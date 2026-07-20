@@ -3,7 +3,7 @@
 > 财富管理 · 香港保险 · 境外资产配置
 > MDRT 百万圆桌会员 · 理财经理 · 高净值业务顾问
 
-一个为向曼祎 (Mandy Xiang) 定制的个人品牌网站，基于其名片信息设计，采用高端深蓝金配色，专业、稳重、可信。
+一个为向曼鹂 (Mandy Xiang) 定制的个人品牌网站，基于其名片信息设计，采用高端深蓝金配色，专业、稳重、可信。
 
 ## 项目特点
 
@@ -224,7 +224,7 @@ nslookup mandyxiang.com
 
 编辑 `index.html`：
 
-- **姓名/职位**：搜索 `向曼祎` 和 `Mandy` 替换
+- **姓名/职位**：搜索 `向曼鹂` 和 `Mandy` 替换
 - **联系电话**：搜索 `Mandy_Xiang` 替换（同时修改联系方式区域）
 - **服务介绍**：搜索对应文字修改
 - **微信号**：在 Contact 区域修改
@@ -327,4 +327,4 @@ nslookup mandyxiang.com
 
 ---
 
-**© 2026 向曼祎 Mandy. All rights reserved.**
+**© 2026 向曼鹂 Mandy. All rights reserved.**

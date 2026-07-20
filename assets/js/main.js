@@ -117,5 +117,5 @@ document.querySelectorAll('.group').forEach(card => {
     });
 });
 
-console.log('%c✨ 向曼祎 Mandy 个人品牌网站', 'color: #d4af37; font-size: 18px; font-weight: bold;');
+console.log('%c✨ 向曼鹂 Mandy 个人品牌网站', 'color: #d4af37; font-size: 18px; font-weight: bold;');
 console.log('%cMDRT 百万圆桌会员 · 财富管理专家', 'color: #a8c0d8; font-size: 12px;');
