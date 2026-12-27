@@ -1,36 +1,86 @@
 # 向曼鹂 Mandy 个人品牌网站
 
-> 财富管理 · 香港保险 · 境外资产配置
-> MDRT 百万圆桌会员 · 理财经理 · 高净值业务顾问
+> 以专业守护财富，以热爱滋养人生
+> MDRT 百万圆桌会员 · 财富管理专家 · ITF 认证业余网球教练 · 马拉松越野跑者 · 山野、海洋与远方
 
-一个为向曼鹂 (Mandy Xiang) 定制的个人品牌网站，基于其名片信息设计，采用高端深蓝金配色，专业、稳重、可信。
+一个为向曼鹂 (Mandy Xiang) 定制的立体个人品牌网站：以高端深蓝金为主基调凸显财富管理专业性，同时融入网球、6 场马拉松与越野跑、二级攀岩 / 攀山、九寨沟奔跑、尼泊尔 ABC 徒步、OW 潜水、冲浪与环游世界等真实生活维度，让访客看到一个全面、可信、立体的人。
+
+## 页面结构（v2.2）
+
+| 板块 | 内容 |
+|------|------|
+| Hero | 双身份首屏：专业肖像 + 球场瞬间，MDRT / ITF 双认证标识 |
+| 关于我 | 「专业面 × 生活面」双面定位 + 双硕士教育背景 + 个人理念 |
+| 财富管理 | 四大业务板块（保险咨询、投资理财、理财策划、其他业务） |
+| 专业资质 | MDRT、双硕士、10+ 年行业深耕 + 运动认证入口 |
+| 球场人生 | ITF PTC 教练认证实景、红土/硬地写真、教学现场、网球×财富长期主义 |
+| 山野与运动 | 二级攀岩 / 攀山运动员证、6 场马拉松完赛证书与奖牌、OW 开放水域潜水、巴厘岛冲浪 |
+| 高原与徒步 | 九寨沟高原奔跑、尼泊尔安纳普尔纳大本营（ABC）徒步 |
+| 环游世界 | 澳美工作与旅居、加拿大枫叶之旅、美国东岸（纽约/华盛顿/Ocean City/大西洋城）、中国香港与欧洲/海岛 |
+| 联系咨询 | 微信二维码（可扫码添加）、微信号、服务区域与时间 |
+
+另有 `index-classic.html` 保留首版纯财富管理页面，可作为精简版备用。
 
 ## 项目特点
 
-- **设计风格**：深蓝金配色，配合 Noto Serif SC 字体，传达专业与高端
+- **设计风格**：深蓝金主色 + 陶土红（球场）/ 青绿（山野）辅助色，专业而不失温度
+- **真实素材**：马拉松完赛证书、ITF 教练认证、二级攀岩/攀山运动员证、网球、冲浪、潜水、枫叶、香港行山等均为本人真实照片；澳洲/加拿大/美国/九寨沟/尼泊尔 ABC 部分目的地主视觉为氛围配图，页面与图注均已明确标注，不虚构经历
 - **响应式布局**：完整适配桌面、平板、手机
-- **流畅动画**：基于 AOS 滚动动画库，渐入效果
-- **性能优化**：使用 Tailwind CSS CDN，单页加载快速
-- **易于维护**：结构清晰的 HTML/CSS/JS 分离
+- **图片灯箱**：点击任意照片/证书可放大查看
+- **流畅动画**：基于 AOS 滚动动画库 + 顶部阅读进度条
+- **性能优化**：使用 Tailwind CSS CDN，图片均压缩优化，单页加载快速
 - **SEO 友好**：完整的 meta 标签、OG 标签、结构化语义
 
 ## 文件结构
 
 ```
 mandyx/
-├── index.html              # 主页面（单页应用）
-├── CNAME                   # 自定义域名配置（部署前需修改）
+├── index.html              # 主页面（v2.2 全面立体版）
+├── index-classic.html      # 首版纯财富管理页面（备用）
+├── CNAME                   # 自定义域名配置
 ├── .gitignore             # Git 忽略文件
 ├── README.md              # 本文件
 └── assets/
     ├── css/
     │   └── style.css      # 自定义样式
     ├── js/
-    │   └── main.js        # 交互脚本
+    │   └── main.js        # 交互脚本（导航/灯箱/进度条）
     └── images/
-        ├── business-card.jpg   # 原始名片图片
-        ├── portrait.jpg        # 个人头像
-        └── wechat-qr.jpg       # 微信二维码
+        ├── portrait.jpg          # 专业形象照
+        ├── wechat-qr.jpg         # 微信二维码
+        ├── business-card.jpg     # 原始名片图片
+        ├── tennis-hero.jpg       # 球场写真（首屏/主图）
+        ├── tennis-forehand.jpg   # 正手击球
+        ├── tennis-lunge.jpg      # 底线移动
+        ├── tennis-clay.jpg       # 红土球场
+        ├── tennis-coach-cert.jpg # ITF PTC 教练认证合影（尼泊尔）
+        ├── tennis-clinic.jpg     # 教学现场
+        ├── climbing-cert.jpg     # 中国香港攀山及攀登总会二级运动员证（攀岩/攀山 Level 2）
+        ├── marathon-cert-2019.jpg # 2019 渣打香港全马 42.195km 成绩证明
+        ├── marathon-cert-2024.jpg # 2024 渣打香港半马成绩证明
+        ├── marathon-cert-2025.jpg # 2025 渣打香港半马成绩证明
+        ├── streetathon-cert-2024.jpg # 2024 嘉里香港街马半马成绩证明
+        ├── marathon-heart.jpg        # 渣打中国香港马拉松官方赛道照（比心）
+        ├── marathon-wave.jpg         # 渣打中国香港马拉松官方赛道照（挥手）
+        ├── streetathon-medal-2024.jpg # 2024 嘉里香港街马半马完赛奖牌
+        ├── marathon-medal-2019.jpg # 2019 渣打香港马拉松完赛奖牌
+        ├── marathon-dawn.jpg     # 长跑主题氛围配图
+        ├── jiuzhaigou-run.jpg    # 九寨沟高原奔跑氛围配图
+        ├── nepal-abc.jpg         # 尼泊尔 ABC 徒步氛围配图
+        ├── dive-turtle.jpg       # 潜水实拍 · 海龟
+        ├── dive-diver.jpg        # 潜水实拍 · 水下
+        ├── surf-bali-1.jpg       # 巴厘岛冲浪实拍
+        ├── surf-bali-2.jpg       # 巴厘岛冲浪实拍
+        ├── travel-maple-leaf.jpg # 枫叶季实拍
+        ├── hk-hike-sign.jpg      # 中国香港麦理浩径实拍
+        ├── hk-lantau-peak.jpg    # 中国香港凤凰山实拍
+        ├── australia-coast.jpg   # 澳洲东海岸氛围配图
+        ├── canada-maple.jpg      # 加拿大枫叶氛围配图
+        ├── usa-newyork.jpg       # 纽约氛围配图
+        ├── atlantic-coast.jpg    # 美国大西洋海岸氛围配图
+        ├── travel-bali.jpg       # 海岛旅行
+        ├── travel-paris.jpg      # 巴黎旅行
+        └── hk-harbour.jpg        # 中国香港维港
 ```
 
 ## 快速开始

@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>向曼鹂 Mandy | 财富管理 · 香港保险 · 境外资产配置</title>
-    <meta name="description" content="向曼鹂 Mandy - MDRT百万圆桌会员，财富管理经理，高净值业务顾问。香港永居10年金融行业从业经验，专注于香港保险、境外资产配置、家族办公室服务。">
-    <meta name="keywords" content="向曼鹂,Mandy,香港保险,财富管理,境外资产配置,家族办公室,MDRT,高净值,理财顾问">
+    <title>向曼鹂 Mandy | 财富管理专家 · 业余网球教练 · 马拉松越野跑者</title>
+    <meta name="description" content="向曼鹂 Mandy - MDRT百万圆桌会员、财富管理经理、高净值业务顾问，同时也是ITF认证业余网球教练、6场马拉松完赛的耐力与越野跑者、中国香港攀山及攀登总会二级运动员（攀岩/攀山）、OW开放水域潜水员与冲浪爱好者；曾于澳大利亚、美国工作与旅居，足迹遍及加拿大、尼泊尔ABC、九寨沟与欧洲。以专业守护财富，以热爱滋养人生。">
+    <meta name="keywords" content="向曼鹂,Mandy,财富管理,香港保险,境外资产配置,家族办公室,MDRT,高净值,理财顾问,业余网球教练,ITF PTC,马拉松,越野跑,九寨沟,尼泊尔ABC,二级攀岩,攀山,OW潜水,冲浪,澳洲工作,美国工作,加拿大枫叶,环游世界">
     <meta name="author" content="Mandy Xiang 向曼鹂">
-    <meta property="og:title" content="向曼鹂 Mandy | 财富管理专家">
-    <meta property="og:description" content="MDRT百万圆桌会员 · 财富管理经理 · 高净值业务顾问">
+    <meta property="og:title" content="向曼鹂 Mandy | 财富管理专家 · 立体人生">
+    <meta property="og:description" content="MDRT百万圆桌会员 · 财富管理专家 · ITF认证业余网球教练 · 6场马拉松完赛 · 二级攀岩运动员 · 尼泊尔ABC · 澳美工作与旅居 · 山野与远方">
     <meta property="og:type" content="website">
     <meta property="og:image" content="assets/images/portrait.jpg">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230a1f3d'/%3E%3Ctext x='50' y='65' font-family='serif' font-size='50' fill='%23d4af37' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
@@ -56,6 +56,17 @@
                             700: '#8a5e1c',
                             800: '#724c1d',
                             900: '#604019',
+                        },
+                        clay: {
+                            300: '#eab999',
+                            400: '#d98a63',
+                            500: '#c46d45',
+                            600: '#a45433',
+                        },
+                        court: {
+                            300: '#9fd6b4',
+                            400: '#6abf8c',
+                            500: '#3f9b6b',
                         }
                     },
                     fontFamily: {
@@ -70,6 +81,9 @@
 </head>
 <body class="bg-navy-950 text-white font-sans antialiased overflow-x-hidden">
 
+    <!-- Scroll progress -->
+    <div id="scroll-progress" class="fixed top-0 left-0 h-0.5 bg-gradient-to-r from-gold-600 via-gold-400 to-clay-400 z-[60]" style="width:0"></div>
+
     <!-- Navigation -->
     <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
         <div class="max-w-7xl mx-auto px-6 lg:px-12 py-4 flex items-center justify-between">
@@ -80,46 +94,54 @@
                     <div class="text-[10px] tracking-[0.3em] text-navy-200 uppercase">Mandy Xiang</div>
                 </div>
             </a>
-            <div class="hidden md:flex items-center gap-8 text-sm">
+            <div class="hidden lg:flex items-center gap-7 text-sm">
                 <a href="#home" class="hover:text-gold-400 transition-colors">首页</a>
                 <a href="#about" class="hover:text-gold-400 transition-colors">关于我</a>
-                <a href="#services" class="hover:text-gold-400 transition-colors">服务范围</a>
+                <a href="#services" class="hover:text-gold-400 transition-colors">财富管理</a>
                 <a href="#credentials" class="hover:text-gold-400 transition-colors">专业资质</a>
+                <a href="#tennis" class="hover:text-gold-400 transition-colors">球场人生</a>
+                <a href="#life" class="hover:text-gold-400 transition-colors">山野与世界</a>
                 <a href="#contact" class="hover:text-gold-400 transition-colors">联系咨询</a>
             </div>
             <a href="#contact" class="hidden md:flex items-center gap-2 px-5 py-2 bg-gold-400 hover:bg-gold-500 text-navy-950 text-sm font-medium rounded-full transition-all hover:scale-105">
                 <i data-lucide="message-circle" class="w-4 h-4"></i>
                 <span>预约咨询</span>
             </a>
-            <button id="mobile-menu-btn" class="md:hidden text-gold-400">
+            <button id="mobile-menu-btn" class="lg:hidden text-gold-400" aria-label="打开菜单">
                 <i data-lucide="menu" class="w-6 h-6"></i>
             </button>
         </div>
         <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden md:hidden bg-navy-900/95 backdrop-blur-lg border-t border-gold-400/20">
+        <div id="mobile-menu" class="hidden lg:hidden bg-navy-900/95 backdrop-blur-lg border-t border-gold-400/20">
             <div class="px-6 py-4 flex flex-col gap-4 text-sm">
                 <a href="#home" class="hover:text-gold-400 transition-colors py-2">首页</a>
                 <a href="#about" class="hover:text-gold-400 transition-colors py-2">关于我</a>
-                <a href="#services" class="hover:text-gold-400 transition-colors py-2">服务范围</a>
+                <a href="#services" class="hover:text-gold-400 transition-colors py-2">财富管理</a>
                 <a href="#credentials" class="hover:text-gold-400 transition-colors py-2">专业资质</a>
+                <a href="#tennis" class="hover:text-gold-400 transition-colors py-2">球场人生</a>
+                <a href="#life" class="hover:text-gold-400 transition-colors py-2">山野与世界</a>
                 <a href="#contact" class="hover:text-gold-400 transition-colors py-2">联系咨询</a>
             </div>
         </div>
     </nav>
 
-    <!-- Hero Section -->
+    <!-- ==================== Hero Section ==================== -->
     <section id="home" class="relative min-h-screen flex items-center overflow-hidden">
-        <!-- Background pattern -->
         <div class="absolute inset-0 hero-bg"></div>
         <div class="absolute inset-0 wave-pattern opacity-30"></div>
+        <div class="absolute -right-40 top-1/4 w-[38rem] h-[38rem] rounded-full bg-clay-500/10 blur-[120px]"></div>
 
-        <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-12 w-full pt-24 pb-12">
-            <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-12 w-full pt-28 pb-16">
+            <div class="grid lg:grid-cols-12 gap-14 items-center">
                 <!-- Left content -->
-                <div class="lg:col-span-7 space-y-8" data-aos="fade-right" data-aos-duration="1000">
-                    <div class="inline-flex items-center gap-2 px-4 py-2 bg-gold-400/10 border border-gold-400/30 rounded-full">
+                <div class="lg:col-span-7 space-y-7" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="inline-flex flex-wrap items-center gap-2 px-4 py-2 bg-gold-400/10 border border-gold-400/30 rounded-full">
                         <span class="w-2 h-2 bg-gold-400 rounded-full animate-pulse"></span>
-                        <span class="text-gold-400 text-xs tracking-[0.2em] uppercase font-medium">MDRT Million Dollar Round Table</span>
+                        <span class="text-gold-400 text-xs tracking-[0.18em] uppercase font-medium">MDRT 百万圆桌会员</span>
+                        <span class="text-navy-400">·</span>
+                        <span class="text-clay-300 text-xs tracking-[0.12em] font-medium">ITF 网球教练认证</span>
+                        <span class="text-navy-400">·</span>
+                        <span class="text-court-300 text-xs tracking-[0.12em] font-medium">跨市场实务 · 全球视野</span>
                     </div>
 
                     <div>
@@ -129,8 +151,13 @@
                         </h1>
                     </div>
 
-                    <p class="text-xl md:text-2xl text-navy-200 font-serif-cn font-light leading-relaxed max-w-2xl">
-                        财富管理 · 香港保险 · 境外资产配置
+                    <p class="font-serif-cn text-2xl md:text-3xl text-white font-light leading-relaxed">
+                        以专业守护财富，<span class="text-gold-400">以热爱滋养人生</span>
+                    </p>
+                    <p class="text-base md:text-lg text-navy-200 leading-relaxed max-w-2xl">
+                        财富管理专家 · 香港保险与境外资产配置 · 业余网球教练<br class="hidden sm:block">
+                        马拉松越野跑者 · 二级攀岩运动员 · 跨文化生活经历
+                        在专业与热爱之间，做一个立体而从容的长期主义者。
                     </p>
 
                     <div class="flex flex-wrap gap-3">
@@ -143,47 +170,63 @@
                         <span class="px-4 py-2 bg-navy-800/60 backdrop-blur border border-gold-400/20 rounded-full text-sm">
                             <span class="text-gold-400">●</span> MDRT 会员
                         </span>
+                        <span class="px-4 py-2 bg-clay-500/10 backdrop-blur border border-clay-400/30 rounded-full text-sm">
+                            <span class="text-clay-400">●</span> 业余网球教练
+                        </span>
+                        <span class="px-4 py-2 bg-court-500/10 backdrop-blur border border-court-400/30 rounded-full text-sm">
+                            <span class="text-court-300">●</span> OW 潜水员 · 冲浪
+                        </span>
+                        <span class="px-4 py-2 bg-gold-400/10 backdrop-blur border border-gold-400/30 rounded-full text-sm">
+                            <span class="text-gold-400">●</span> 6 场马拉松 · 越野跑者
+                        </span>
                     </div>
 
-                    <div class="flex flex-wrap gap-4 pt-4">
+                    <div class="flex flex-wrap gap-4 pt-2">
                         <a href="#contact" class="group inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-gold-400 to-gold-500 text-navy-950 font-semibold rounded-full hover:scale-105 transition-all shadow-lg shadow-gold-400/30">
-                            <span>立即预约咨询</span>
+                            <span>预约财富咨询</span>
                             <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
                         </a>
-                        <a href="#services" class="inline-flex items-center gap-2 px-8 py-4 border border-gold-400/40 text-gold-400 rounded-full hover:bg-gold-400/10 transition-all">
-                            <span>了解服务</span>
+                        <a href="#about" class="inline-flex items-center gap-2 px-8 py-4 border border-gold-400/40 text-gold-400 rounded-full hover:bg-gold-400/10 transition-all">
+                            <span>认识更立体的我</span>
                             <i data-lucide="chevron-down" class="w-5 h-5"></i>
                         </a>
                     </div>
 
                     <!-- Stats -->
-                    <div class="grid grid-cols-3 gap-6 pt-8 border-t border-gold-400/20">
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-5 pt-8 border-t border-gold-400/20">
                         <div>
-                            <div class="text-3xl md:text-4xl font-serif-en font-bold text-gold-400" data-count="10">10+</div>
+                            <div class="text-3xl font-serif-en font-bold text-gold-400">10+</div>
                             <div class="text-xs text-navy-200 mt-1 tracking-wider">年行业经验</div>
                         </div>
                         <div>
-                            <div class="text-3xl md:text-4xl font-serif-en font-bold text-gold-400">2</div>
+                            <div class="text-3xl font-serif-en font-bold text-gold-400">2</div>
                             <div class="text-xs text-navy-200 mt-1 tracking-wider">硕士学位</div>
                         </div>
                         <div>
-                            <div class="text-3xl md:text-4xl font-serif-en font-bold text-gold-400">MDRT</div>
+                            <div class="text-3xl font-serif-en font-bold text-gold-400">MDRT</div>
                             <div class="text-xs text-navy-200 mt-1 tracking-wider">百万圆桌会员</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-serif-en font-bold text-clay-300">6</div>
+                            <div class="text-xs text-navy-200 mt-1 tracking-wider">场马拉松完赛</div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Right: Portrait -->
+                <!-- Right: Dual Portrait Composition -->
                 <div class="lg:col-span-5 flex justify-center" data-aos="fade-left" data-aos-duration="1200">
-                    <div class="relative">
-                        <!-- Decorative frame -->
-                        <div class="absolute -inset-4 bg-gradient-to-br from-gold-400/20 via-transparent to-gold-400/20 rounded-3xl blur-2xl"></div>
-                        <div class="absolute -top-6 -right-6 w-24 h-24 border-t-2 border-r-2 border-gold-400/60 rounded-tr-3xl"></div>
-                        <div class="absolute -bottom-6 -left-6 w-24 h-24 border-b-2 border-l-2 border-gold-400/60 rounded-bl-3xl"></div>
+                    <div class="relative w-full max-w-md pt-6 pb-16">
+                        <div class="absolute -inset-4 bg-gradient-to-br from-gold-400/20 via-transparent to-clay-400/20 rounded-3xl blur-2xl"></div>
+                        <div class="absolute -top-2 -right-2 w-24 h-24 border-t-2 border-r-2 border-gold-400/60 rounded-tr-3xl"></div>
 
-                        <div class="relative w-72 h-96 md:w-96 md:h-[28rem] rounded-3xl overflow-hidden border-2 border-gold-400/30 shadow-2xl shadow-gold-400/20">
-                            <img src="assets/images/portrait.jpg" alt="向曼鹂 Mandy - 财富管理专家" class="w-full h-full object-cover">
-                            <div class="absolute inset-0 bg-gradient-to-t from-navy-950/40 via-transparent to-transparent"></div>
+                        <!-- Professional portrait -->
+                        <div class="relative w-full aspect-[3/4] rounded-3xl overflow-hidden border-2 border-gold-400/30 shadow-2xl shadow-gold-400/20">
+                            <img src="assets/images/portrait.jpg" alt="向曼鹂 Mandy - 财富管理专家" class="w-full h-full object-cover object-top">
+                            <div class="absolute inset-0 bg-gradient-to-t from-navy-950/60 via-transparent to-transparent"></div>
+                            <div class="absolute bottom-5 left-5 right-5 flex items-center justify-between">
+                                <span class="text-xs tracking-[0.25em] uppercase text-gold-300">Wealth Advisor</span>
+                                <span class="text-[11px] text-white/80">专业面</span>
+                            </div>
                         </div>
 
                         <!-- Floating MDRT Badge -->
@@ -194,19 +237,29 @@
                             </div>
                             <div class="text-[8px] text-gold-400/80 text-center leading-tight">QUALIFIED<br>MEMBER</div>
                         </div>
+
+                        <!-- Overlapping tennis card -->
+                        <div class="absolute -bottom-2 -right-3 sm:right-0 w-48 sm:w-56 rounded-2xl overflow-hidden border-2 border-clay-400/60 shadow-2xl shadow-black/50 bg-navy-900">
+                            <div class="h-36 sm:h-44 overflow-hidden">
+                                <img src="assets/images/tennis-hero.jpg" alt="向曼鹂 Mandy 在网球场" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-700">
+                            </div>
+                            <div class="px-4 py-2.5 flex items-center justify-between">
+                                <span class="text-xs font-serif-cn text-clay-300">球场上的 Mandy</span>
+                                <i data-lucide="circle-dot" class="w-4 h-4 text-court-400"></i>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
 
-        <!-- Scroll indicator -->
         <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce">
             <span class="text-xs text-gold-400 tracking-widest">SCROLL</span>
             <i data-lucide="chevron-down" class="w-5 h-5 text-gold-400"></i>
         </div>
     </section>
 
-    <!-- About Section -->
+    <!-- ==================== About / Dual Identity ==================== -->
     <section id="about" class="relative py-24 lg:py-32 bg-navy-900">
         <div class="absolute inset-0 opacity-5">
             <div class="absolute inset-0" style="background-image: radial-gradient(circle at 2px 2px, #d4af37 1px, transparent 0); background-size: 40px 40px;"></div>
@@ -214,18 +267,72 @@
 
         <div class="relative max-w-7xl mx-auto px-6 lg:px-12">
             <!-- Section header -->
-            <div class="text-center mb-20" data-aos="fade-up">
+            <div class="text-center mb-16" data-aos="fade-up">
                 <div class="inline-flex items-center gap-3 mb-4">
                     <div class="w-12 h-px bg-gold-400"></div>
                     <span class="text-gold-400 text-sm tracking-[0.3em] uppercase">About Me</span>
                     <div class="w-12 h-px bg-gold-400"></div>
                 </div>
                 <h2 class="font-serif-cn text-4xl md:text-5xl lg:text-6xl font-bold">
-                    值得信赖的<br><span class="text-gold-400">财富管理专家</span>
+                    专业是底色，<br><span class="text-gold-400">热爱是光芒</span>
                 </h2>
                 <p class="text-navy-200 mt-6 max-w-2xl mx-auto leading-relaxed">
-                    融合国际教育背景与香港本土金融经验，为高净值客户提供专业、稳健的全球资产配置方案
+                    在客户面前，她是严谨审慎的财富管理顾问；在球场、山径和旅途中，她是持续突破自我的长期主义者。两个面向，同一个内核：专注、自律、值得托付。
                 </p>
+            </div>
+
+            <!-- Two-sided identity cards -->
+            <div class="grid md:grid-cols-2 gap-6 lg:gap-8 mb-20">
+                <div class="relative p-8 lg:p-10 rounded-3xl border border-gold-400/30 bg-gradient-to-br from-navy-800/90 to-navy-900/90 hover:border-gold-400/60 transition-all overflow-hidden" data-aos="fade-right">
+                    <div class="absolute -right-10 -top-10 w-40 h-40 rounded-full bg-gold-400/5 blur-2xl"></div>
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-14 h-14 rounded-2xl bg-gold-400/15 border border-gold-400/30 flex items-center justify-center">
+                            <i data-lucide="briefcase-business" class="w-7 h-7 text-gold-400"></i>
+                        </div>
+                        <div>
+                            <div class="text-xs tracking-[0.25em] uppercase text-gold-400">Professional</div>
+                            <h3 class="font-serif-cn text-2xl font-semibold text-white mt-1">专业面 · 财富管理</h3>
+                        </div>
+                    </div>
+                    <p class="text-navy-200 leading-relaxed text-sm mb-6">
+                        融合国际教育背景与中国香港本土金融经验，曾于澳大利亚、美国工作与旅居，熟稔跨文化沟通与不同市场的实务语境；为高净值客户提供专业、稳健的全球资产配置方案，以长期视角陪伴客户穿越周期。
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="text-xs px-3 py-1.5 rounded-full bg-gold-400/10 text-gold-300 border border-gold-400/20">MDRT 百万圆桌</span>
+                        <span class="text-xs px-3 py-1.5 rounded-full bg-gold-400/10 text-gold-300 border border-gold-400/20">10年金融从业</span>
+                        <span class="text-xs px-3 py-1.5 rounded-full bg-gold-400/10 text-gold-300 border border-gold-400/20">双硕士</span>
+                        <span class="text-xs px-3 py-1.5 rounded-full bg-gold-400/10 text-gold-300 border border-gold-400/20">澳美工作与旅居</span>
+                    </div>
+                    <a href="#services" class="inline-flex items-center gap-2 text-sm text-gold-400 hover:text-gold-300 transition-colors">
+                        了解财富管理服务 <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <div class="relative p-8 lg:p-10 rounded-3xl border border-clay-400/30 bg-gradient-to-br from-navy-800/90 to-navy-900/90 hover:border-clay-400/60 transition-all overflow-hidden" data-aos="fade-left">
+                    <div class="absolute -right-10 -top-10 w-40 h-40 rounded-full bg-clay-400/10 blur-2xl"></div>
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-14 h-14 rounded-2xl bg-clay-400/15 border border-clay-400/30 flex items-center justify-center">
+                            <i data-lucide="circle-dot" class="w-7 h-7 text-clay-300"></i>
+                        </div>
+                        <div>
+                            <div class="text-xs tracking-[0.25em] uppercase text-clay-300">Personal</div>
+                            <h3 class="font-serif-cn text-2xl font-semibold text-white mt-1">生活面 · 运动与世界</h3>
+                        </div>
+                    </div>
+                    <p class="text-navy-200 leading-relaxed text-sm mb-6">
+                        ITF 认证业余网球教练、6 场马拉松完赛的耐力与越野跑者、中国香港攀山及攀登总会二级运动员（攀岩 / 攀山），亦是 OW 开放水域潜水员与冲浪爱好者；曾赴九寨沟奔跑、完成尼泊尔 ABC 徒步，足迹遍及澳、美、加与欧洲。运动与远方教会她的，正是风险意识、配速与坚持。
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="text-xs px-3 py-1.5 rounded-full bg-clay-400/10 text-clay-300 border border-clay-400/20">ITF 网球教练认证</span>
+                        <span class="text-xs px-3 py-1.5 rounded-full bg-clay-400/10 text-clay-300 border border-clay-400/20">6 场马拉松 · 越野跑</span>
+                        <span class="text-xs px-3 py-1.5 rounded-full bg-clay-400/10 text-clay-300 border border-clay-400/20">二级攀岩运动员</span>
+                        <span class="text-xs px-3 py-1.5 rounded-full bg-clay-400/10 text-clay-300 border border-clay-400/20">OW 潜水 · 冲浪</span>
+                        <span class="text-xs px-3 py-1.5 rounded-full bg-clay-400/10 text-clay-300 border border-clay-400/20">九寨沟 · 尼泊尔 ABC</span>
+                    </div>
+                    <a href="#tennis" class="inline-flex items-center gap-2 text-sm text-clay-300 hover:text-clay-200 transition-colors">
+                        走进球场与山海 <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
             </div>
 
             <div class="grid lg:grid-cols-2 gap-12 items-center">
@@ -241,8 +348,8 @@
                                     <h3 class="font-serif-cn text-xl font-semibold text-white">香港浸会大学</h3>
                                     <span class="text-2xl">🇭🇰</span>
                                 </div>
-                                <p class="text-gold-400 font-serif-cn text-sm">传媒硕士</p>
-                                <p class="text-navy-200 text-sm mt-2">Master of Communication, Hong Kong Baptist University</p>
+                                <p class="text-gold-400 font-serif-cn text-sm">传媒管理硕士</p>
+                                <p class="text-navy-200 text-sm mt-2">Master of Social Sciences in Media Management, Hong Kong Baptist University</p>
                             </div>
                         </div>
                     </div>
@@ -269,9 +376,9 @@
                                 <i data-lucide="briefcase" class="w-6 h-6 text-gold-400"></i>
                             </div>
                             <div>
-                                <h3 class="font-serif-cn text-xl font-semibold text-white mb-2">香港永居 · 10年深耕</h3>
+                                <h3 class="font-serif-cn text-xl font-semibold text-white mb-2">中国香港永居 · 10年深耕</h3>
                                 <p class="text-navy-200 text-sm leading-relaxed">
-                                    香港永久居民，深耕金融行业十年，精通香港保险市场、跨境资产配置及家族财富传承规划。
+                                    中国香港永久居民，深耕金融行业十年，精通中国香港保险市场、跨境资产配置及家族财富传承规划。
                                 </p>
                             </div>
                         </div>
@@ -311,10 +418,9 @@
         </div>
     </section>
 
-    <!-- Services Section -->
+    <!-- ==================== Services Section ==================== -->
     <section id="services" class="relative py-24 lg:py-32 bg-gradient-to-b from-navy-900 to-navy-950">
         <div class="max-w-7xl mx-auto px-6 lg:px-12">
-            <!-- Section header -->
             <div class="text-center mb-20" data-aos="fade-up">
                 <div class="inline-flex items-center gap-3 mb-4">
                     <div class="w-12 h-px bg-gold-400"></div>
@@ -329,9 +435,8 @@
                 </p>
             </div>
 
-            <!-- Service cards -->
             <div class="grid md:grid-cols-2 gap-6 lg:gap-8">
-                <!-- Service 1: Insurance -->
+                <!-- Service 1 -->
                 <div class="group relative" data-aos="fade-up" data-aos-delay="0">
                     <div class="absolute inset-0 bg-gradient-to-br from-gold-400/0 to-gold-400/0 group-hover:from-gold-400/5 group-hover:to-gold-400/10 rounded-3xl transition-all duration-500"></div>
                     <div class="relative p-8 lg:p-10 border border-gold-400/20 rounded-3xl hover:border-gold-400/60 transition-all duration-500 h-full">
@@ -344,23 +449,14 @@
                         <h3 class="font-serif-cn text-2xl font-bold text-white mb-3">保险咨询</h3>
                         <p class="text-gold-400 text-sm tracking-wider mb-4 uppercase">Insurance Consulting</p>
                         <ul class="space-y-3 text-navy-200">
-                            <li class="flex items-start gap-3">
-                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
-                                <span>分红重疾险规划</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
-                                <span>环球高端医疗保障</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
-                                <span>多元货币储蓄保险</span>
-                            </li>
+                            <li class="flex items-start gap-3"><i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i><span>分红重疾险规划</span></li>
+                            <li class="flex items-start gap-3"><i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i><span>环球高端医疗保障</span></li>
+                            <li class="flex items-start gap-3"><i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i><span>多元货币储蓄保险</span></li>
                         </ul>
                     </div>
                 </div>
 
-                <!-- Service 2: Investment -->
+                <!-- Service 2 -->
                 <div class="group relative" data-aos="fade-up" data-aos-delay="100">
                     <div class="absolute inset-0 bg-gradient-to-br from-gold-400/0 to-gold-400/0 group-hover:from-gold-400/5 group-hover:to-gold-400/10 rounded-3xl transition-all duration-500"></div>
                     <div class="relative p-8 lg:p-10 border border-gold-400/20 rounded-3xl hover:border-gold-400/60 transition-all duration-500 h-full">
@@ -373,27 +469,15 @@
                         <h3 class="font-serif-cn text-2xl font-bold text-white mb-3">投资理财管理</h3>
                         <p class="text-gold-400 text-sm tracking-wider mb-4 uppercase">Investment Management</p>
                         <ul class="space-y-3 text-navy-200">
-                            <li class="flex items-start gap-3">
-                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
-                                <span>保费融资方案</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
-                                <span>环球基金投资</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
-                                <span>信托传承规划</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
-                                <span>家族办公室服务</span>
-                            </li>
+                            <li class="flex items-start gap-3"><i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i><span>保费融资方案</span></li>
+                            <li class="flex items-start gap-3"><i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i><span>环球基金投资</span></li>
+                            <li class="flex items-start gap-3"><i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i><span>信托传承规划</span></li>
+                            <li class="flex items-start gap-3"><i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i><span>家族办公室服务</span></li>
                         </ul>
                     </div>
                 </div>
 
-                <!-- Service 3: Financial Planning -->
+                <!-- Service 3 -->
                 <div class="group relative" data-aos="fade-up" data-aos-delay="200">
                     <div class="absolute inset-0 bg-gradient-to-br from-gold-400/0 to-gold-400/0 group-hover:from-gold-400/5 group-hover:to-gold-400/10 rounded-3xl transition-all duration-500"></div>
                     <div class="relative p-8 lg:p-10 border border-gold-400/20 rounded-3xl hover:border-gold-400/60 transition-all duration-500 h-full">
@@ -406,27 +490,15 @@
                         <h3 class="font-serif-cn text-2xl font-bold text-white mb-3">理财策划</h3>
                         <p class="text-gold-400 text-sm tracking-wider mb-4 uppercase">Financial Planning</p>
                         <ul class="space-y-3 text-navy-200">
-                            <li class="flex items-start gap-3">
-                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
-                                <span>美金储蓄计划</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
-                                <span>全球资产配置</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
-                                <span>子女教育基金</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
-                                <span>退休养老金规划</span>
-                            </li>
+                            <li class="flex items-start gap-3"><i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i><span>美金储蓄计划</span></li>
+                            <li class="flex items-start gap-3"><i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i><span>全球资产配置</span></li>
+                            <li class="flex items-start gap-3"><i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i><span>子女教育基金</span></li>
+                            <li class="flex items-start gap-3"><i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i><span>退休养老金规划</span></li>
                         </ul>
                     </div>
                 </div>
 
-                <!-- Service 4: Other Services -->
+                <!-- Service 4 -->
                 <div class="group relative" data-aos="fade-up" data-aos-delay="300">
                     <div class="absolute inset-0 bg-gradient-to-br from-gold-400/0 to-gold-400/0 group-hover:from-gold-400/5 group-hover:to-gold-400/10 rounded-3xl transition-all duration-500"></div>
                     <div class="relative p-8 lg:p-10 border border-gold-400/20 rounded-3xl hover:border-gold-400/60 transition-all duration-500 h-full">
@@ -439,24 +511,14 @@
                         <h3 class="font-serif-cn text-2xl font-bold text-white mb-3">其他业务</h3>
                         <p class="text-gold-400 text-sm tracking-wider mb-4 uppercase">Other Services</p>
                         <ul class="space-y-3 text-navy-200">
-                            <li class="flex items-start gap-3">
-                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
-                                <span>香港银行开户</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
-                                <span>高才/优才投资移民</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
-                                <span>港加英美名校留学规划</span>
-                            </li>
+                            <li class="flex items-start gap-3"><i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i><span>中国香港银行开户</span></li>
+                            <li class="flex items-start gap-3"><i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i><span>高才/优才投资移民</span></li>
+                            <li class="flex items-start gap-3"><i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i><span>港加英美名校留学规划</span></li>
                         </ul>
                     </div>
                 </div>
             </div>
 
-            <!-- Disclaimer -->
             <div class="mt-12 text-center text-xs text-navy-300 max-w-3xl mx-auto" data-aos="fade-up">
                 <p class="leading-relaxed">
                     *以上服务根据客户需求及合规要求提供，具体方案以正式咨询沟通为准。投资有风险，理财需谨慎，过往业绩不代表未来表现。
@@ -465,10 +527,9 @@
         </div>
     </section>
 
-    <!-- Credentials Section -->
+    <!-- ==================== Credentials Section ==================== -->
     <section id="credentials" class="relative py-24 lg:py-32 bg-navy-900 overflow-hidden">
         <div class="absolute inset-0 wave-pattern opacity-20"></div>
-
         <div class="relative max-w-7xl mx-auto px-6 lg:px-12">
             <div class="text-center mb-20" data-aos="fade-up">
                 <div class="inline-flex items-center gap-3 mb-4">
@@ -482,46 +543,586 @@
             </div>
 
             <div class="grid md:grid-cols-3 gap-8">
-                <!-- MDRT Card -->
                 <div class="text-center p-10 bg-gradient-to-b from-navy-800 to-navy-900 border border-gold-400/30 rounded-3xl hover:scale-105 transition-transform duration-500" data-aos="zoom-in">
                     <div class="w-32 h-32 mx-auto mb-6 rounded-full bg-gradient-to-br from-gold-400/20 to-gold-400/5 border-2 border-gold-400 flex items-center justify-center">
                         <i data-lucide="award" class="w-16 h-16 text-gold-400"></i>
                     </div>
                     <h3 class="font-serif-en text-2xl font-bold text-gold-400 mb-2">MDRT</h3>
                     <p class="font-serif-cn text-lg text-white mb-2">百万圆桌会员</p>
-                    <p class="text-sm text-navy-200 leading-relaxed">
-                        全球寿险行业最高荣誉之一<br>代表专业与诚信的卓越标准
-                    </p>
+                    <p class="text-sm text-navy-200 leading-relaxed">全球寿险行业最高荣誉之一<br>代表专业与诚信的卓越标准</p>
                 </div>
 
-                <!-- Education Card -->
                 <div class="text-center p-10 bg-gradient-to-b from-navy-800 to-navy-900 border border-gold-400/30 rounded-3xl hover:scale-105 transition-transform duration-500" data-aos="zoom-in" data-aos-delay="100">
                     <div class="w-32 h-32 mx-auto mb-6 rounded-full bg-gradient-to-br from-gold-400/20 to-gold-400/5 border-2 border-gold-400 flex items-center justify-center">
                         <i data-lucide="graduation-cap" class="w-16 h-16 text-gold-400"></i>
                     </div>
                     <h3 class="font-serif-en text-2xl font-bold text-gold-400 mb-2">双硕士</h3>
                     <p class="font-serif-cn text-lg text-white mb-2">跨国教育背景</p>
-                    <p class="text-sm text-navy-200 leading-relaxed">
-                        港浸大传媒硕士 +<br>费尔菲尔德商业分析硕士
-                    </p>
+                    <p class="text-sm text-navy-200 leading-relaxed">港浸大传媒管理硕士 +<br>费尔菲尔德商业分析硕士</p>
                 </div>
 
-                <!-- Experience Card -->
                 <div class="text-center p-10 bg-gradient-to-b from-navy-800 to-navy-900 border border-gold-400/30 rounded-3xl hover:scale-105 transition-transform duration-500" data-aos="zoom-in" data-aos-delay="200">
                     <div class="w-32 h-32 mx-auto mb-6 rounded-full bg-gradient-to-br from-gold-400/20 to-gold-400/5 border-2 border-gold-400 flex items-center justify-center">
                         <i data-lucide="clock" class="w-16 h-16 text-gold-400"></i>
                     </div>
                     <h3 class="font-serif-en text-2xl font-bold text-gold-400 mb-2">10+</h3>
                     <p class="font-serif-cn text-lg text-white mb-2">年行业深耕</p>
-                    <p class="text-sm text-navy-200 leading-relaxed">
-                        香港永居身份<br>深谙本地金融生态
-                    </p>
+                    <p class="text-sm text-navy-200 leading-relaxed">中国香港永居身份<br>深谙本地金融生态</p>
+                </div>
+            </div>
+
+            <!-- Cross-link to lifestyle credentials -->
+            <div class="mt-10 p-6 rounded-2xl border border-clay-400/20 bg-clay-500/5 flex flex-col md:flex-row items-center justify-between gap-4" data-aos="fade-up">
+                <div class="flex items-center gap-4 text-center md:text-left">
+                    <div class="w-11 h-11 rounded-xl bg-clay-400/15 flex items-center justify-center flex-shrink-0">
+                        <i data-lucide="medal" class="w-6 h-6 text-clay-300"></i>
+                    </div>
+                    <div>
+                        <div class="text-sm font-serif-cn text-white">运动与户外的专业认证</div>
+                        <div class="text-xs text-navy-200 mt-1">ITF 国际网联 Play Tennis Course（PTC）教练认证 · 中国香港攀山及攀登总会二级运动员证（攀岩 / 攀山）· OW 开放水域潜水员 · 6 场马拉松完赛</div>
+                    </div>
+                </div>
+                <a href="#tennis" class="inline-flex items-center gap-2 text-sm text-clay-300 hover:text-clay-200 whitespace-nowrap">
+                    查看认证实景 <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== Tennis Section ==================== -->
+    <section id="tennis" class="relative py-24 lg:py-32 bg-gradient-to-b from-navy-950 via-[#0b1d2e] to-navy-950 overflow-hidden">
+        <!-- clay court accent glow -->
+        <div class="absolute -left-40 top-1/3 w-[36rem] h-[36rem] rounded-full bg-clay-500/10 blur-[120px]"></div>
+        <div class="absolute inset-0 opacity-[0.04]" style="background-image: linear-gradient(90deg,#d98a63 1px,transparent 1px),linear-gradient(#d98a63 1px,transparent 1px);background-size:80px 80px;"></div>
+
+        <div class="relative max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <div class="inline-flex items-center gap-3 mb-4">
+                    <div class="w-12 h-px bg-clay-400"></div>
+                    <span class="text-clay-300 text-sm tracking-[0.3em] uppercase">Court &amp; Coaching</span>
+                    <div class="w-12 h-px bg-clay-400"></div>
+                </div>
+                <h2 class="font-serif-cn text-4xl md:text-5xl lg:text-6xl font-bold">
+                    球场之上，<br><span class="text-clay-300">也是长期主义者</span>
+                </h2>
+                <p class="text-navy-200 mt-6 max-w-2xl mx-auto leading-relaxed">
+                    从热爱挥拍到走上教练席，网球教会我的，与财富管理惊人地相通：看清节奏、守住底线、相信复利。持有 ITF 国际网联 Play Tennis Course（PTC）教练认证，也乐于把这份专注与耐心分享给更多人。
+                </p>
+            </div>
+
+            <!-- Feature row -->
+            <div class="grid lg:grid-cols-12 gap-8 items-stretch mb-10">
+                <!-- Main photo -->
+                <div class="lg:col-span-7 relative rounded-3xl overflow-hidden border border-clay-400/30 group cursor-pointer gallery-item" data-gallery="assets/images/tennis-hero.jpg" data-caption="球场上的 Mandy · 发球瞬间" data-aos="fade-right">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img src="assets/images/tennis-hero.jpg" alt="向曼鹂在网球场挥拍" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/70 via-transparent to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 right-6 flex items-end justify-between">
+                        <div>
+                            <div class="text-[11px] tracking-[0.25em] uppercase text-clay-300">On the Court</div>
+                            <div class="font-serif-cn text-xl text-white mt-1">守住节奏，也守住热爱</div>
+                        </div>
+                        <span class="w-10 h-10 rounded-full bg-white/10 backdrop-blur border border-white/20 flex items-center justify-center">
+                            <i data-lucide="maximize-2" class="w-4 h-4 text-white"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Certificate + coach story -->
+                <div class="lg:col-span-5 flex flex-col gap-6" data-aos="fade-left">
+                    <div class="flex-1 rounded-3xl border border-gold-400/25 bg-navy-900/80 p-6 lg:p-8 flex flex-col sm:flex-row gap-6 items-center">
+                        <div class="w-40 sm:w-44 flex-shrink-0 rounded-2xl overflow-hidden border border-gold-400/30 cursor-pointer gallery-item" data-gallery="assets/images/tennis-coach-cert.jpg" data-caption="ITF / Nepal Tennis Association · Play Tennis Course（PTC）认证 · 2025">
+                            <img src="assets/images/tennis-coach-cert.jpg" alt="向曼鹂手持 ITF 网球教练认证证书" class="w-full h-56 object-cover object-center hover:scale-105 transition-transform duration-700">
+                        </div>
+                        <div class="text-center sm:text-left">
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-clay-400/15 border border-clay-400/30 text-clay-300 text-[11px] mb-3">
+                                <i data-lucide="badge-check" class="w-3.5 h-3.5"></i> 持证认证
+                            </div>
+                            <h3 class="font-serif-cn text-xl font-semibold text-white">ITF 业余网球教练认证</h3>
+                            <p class="text-gold-400 text-xs tracking-wider mt-1 uppercase">Play Tennis Course · PTC</p>
+                            <p class="text-navy-200 text-sm leading-relaxed mt-3">
+                                国际网球联合会（ITF）Play Tennis Course 课程认证，2025 年于尼泊尔 NTA 网球中心完成并通过考核。
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="rounded-3xl border border-court-400/25 bg-court-500/5 p-6 lg:p-7">
+                        <div class="flex items-center gap-3 mb-3">
+                            <i data-lucide="whistle" class="w-5 h-5 text-court-400"></i>
+                            <span class="font-serif-cn text-base text-white">从学员到教练</span>
+                        </div>
+                        <p class="text-navy-200 text-sm leading-relaxed">
+                            喜欢打球，也喜欢带人打球。无论是带朋友入门、纠正动作，还是陪孩子找到击球的节奏，都让我体会到「陪伴成长」与「长期规划」之间微妙的相似。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-14">
+                <div class="rounded-2xl overflow-hidden border border-clay-400/20 cursor-pointer gallery-item group relative" data-gallery="assets/images/tennis-forehand.jpg" data-caption="正手抽击 · 力量与平衡" data-aos="fade-up" data-aos-delay="0">
+                    <div class="aspect-[3/4] overflow-hidden"><img src="assets/images/tennis-forehand.jpg" alt="正手击球" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4"><span class="text-xs text-clay-300">正手抽击</span></div>
+                </div>
+                <div class="rounded-2xl overflow-hidden border border-clay-400/20 cursor-pointer gallery-item group relative" data-gallery="assets/images/tennis-lunge.jpg" data-caption="底线救球 · 预判与移动" data-aos="fade-up" data-aos-delay="80">
+                    <div class="aspect-[3/4] overflow-hidden"><img src="assets/images/tennis-lunge.jpg" alt="底线移动击球" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4"><span class="text-xs text-clay-300">底线移动</span></div>
+                </div>
+                <div class="rounded-2xl overflow-hidden border border-clay-400/20 cursor-pointer gallery-item group relative" data-gallery="assets/images/tennis-clay.jpg" data-caption="红土球场 · 耐心拉锯" data-aos="fade-up" data-aos-delay="160">
+                    <div class="aspect-[3/4] overflow-hidden"><img src="assets/images/tennis-clay.jpg" alt="红土球场对打" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4"><span class="text-xs text-clay-300">红土对拉</span></div>
+                </div>
+                <div class="rounded-2xl overflow-hidden border border-clay-400/20 cursor-pointer gallery-item group relative" data-gallery="assets/images/tennis-clinic.jpg" data-caption="教学现场 · 与球友一起进步" data-aos="fade-up" data-aos-delay="240">
+                    <div class="aspect-[3/4] overflow-hidden"><img src="assets/images/tennis-clinic.jpg" alt="网球教学现场" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4"><span class="text-xs text-clay-300">教学现场</span></div>
+                </div>
+            </div>
+
+            <!-- Tennis ↔ Wealth philosophy bridge -->
+            <div class="rounded-3xl border border-gold-400/20 bg-navy-900/70 p-8 lg:p-10" data-aos="fade-up">
+                <div class="text-center mb-8">
+                    <span class="text-xs tracking-[0.3em] uppercase text-gold-400">The Common Thread</span>
+                    <h3 class="font-serif-cn text-2xl md:text-3xl text-white mt-3">球场与财富，共享同一套长期主义</h3>
+                </div>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="p-6 rounded-2xl bg-navy-800/50 border border-clay-400/15">
+                        <div class="text-clay-300 font-serif-cn text-lg mb-2">节奏感</div>
+                        <p class="text-sm text-navy-200 leading-relaxed">不急于一拍制胜，也不被短期波动打乱阵脚；把每一次决策放在更长的回合里看待。</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-navy-800/50 border border-clay-400/15">
+                        <div class="text-clay-300 font-serif-cn text-lg mb-2">底线意识</div>
+                        <p class="text-sm text-navy-200 leading-relaxed">先稳住防守与风险边界，再寻找进攻机会；资产配置亦是如此，先守后攻。</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-navy-800/50 border border-clay-400/15">
+                        <div class="text-clay-300 font-serif-cn text-lg mb-2">复利与坚持</div>
+                        <p class="text-sm text-navy-200 leading-relaxed">发球、步法、资产配置，都没有一蹴而就的捷径，靠的是日复一日的 disciplined 积累。</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
+    <!-- ==================== Outdoor / Marathon / Travel ==================== -->
+    <section id="life" class="relative py-24 lg:py-32 bg-navy-900">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <div class="inline-flex items-center gap-3 mb-4">
+                    <div class="w-12 h-px bg-court-400"></div>
+                    <span class="text-court-300 text-sm tracking-[0.3em] uppercase">Beyond the Office</span>
+                    <div class="w-12 h-px bg-court-400"></div>
+                </div>
+                <h2 class="font-serif-cn text-4xl md:text-5xl lg:text-6xl font-bold">
+                    山野、海洋<span class="text-gold-400">与远方</span>
+                </h2>
+                <p class="text-navy-200 mt-6 max-w-3xl mx-auto leading-relaxed">
+                    专业之外，我曾于澳大利亚、美国工作与旅居，也沿北美枫叶线从加拿大走到美国东岸；6 场马拉松、九寨沟奔跑、尼泊尔 ABC 徒步、二级攀岩、冲浪与潜水，让我学会评估风险、稳住配速，也始终对世界保有好奇。
+                </p>
+                <div class="flex flex-wrap justify-center gap-2 mt-7">
+                    <span class="text-xs px-3 py-1.5 rounded-full bg-navy-800/80 border border-gold-400/20 text-navy-200">🏃 6 场马拉松 · 越野跑者</span>
+                    <span class="text-xs px-3 py-1.5 rounded-full bg-navy-800/80 border border-gold-400/20 text-navy-200">⛰️ 九寨沟奔跑 · 尼泊尔 ABC 徒步</span>
+                    <span class="text-xs px-3 py-1.5 rounded-full bg-navy-800/80 border border-gold-400/20 text-navy-200">🧗 二级攀岩运动员</span>
+                    <span class="text-xs px-3 py-1.5 rounded-full bg-navy-800/80 border border-gold-400/20 text-navy-200">🇦🇺🇺🇸 澳美工作与旅居</span>
+                    <span class="text-xs px-3 py-1.5 rounded-full bg-navy-800/80 border border-gold-400/20 text-navy-200">🍁 加拿大枫叶 · 🤿 OW 潜水 · 🏄 冲浪</span>
+                </div>
+            </div>
+
+            <!-- ===== Part A: Sports & Certifications ===== -->
+            <div class="flex items-end justify-between mb-8" data-aos="fade-up">
+                <div>
+                    <span class="text-xs tracking-[0.25em] uppercase text-court-300">Motion &amp; Endurance</span>
+                    <h3 class="font-serif-cn text-2xl md:text-3xl text-white mt-2">耐力、岩壁与山径</h3>
+                </div>
+                <span class="hidden sm:block text-xs text-navy-300">风险意识 · 配速 · 长期主义</span>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6 lg:gap-8 mb-20">
+                <!-- Climbing -->
+                <div class="group rounded-3xl overflow-hidden border border-court-400/20 bg-navy-800/60 hover:border-court-400/50 transition-all" data-aos="fade-up">
+                    <div class="grid sm:grid-cols-2">
+                        <div class="h-64 sm:h-auto overflow-hidden cursor-pointer gallery-item relative" data-gallery="assets/images/climbing-cert.jpg" data-caption="中国香港攀山及攀登总会 · 二级运动员证（攀岩 / 攀山）· Level 2 · 2022">
+                            <img src="assets/images/climbing-cert.jpg" alt="中国香港攀山及攀登总会二级运动员（攀岩/攀山）证书" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        </div>
+                        <div class="p-7 flex flex-col justify-center">
+                            <div class="flex items-center gap-2 text-court-300 text-xs tracking-[0.2em] uppercase mb-3">
+                                <i data-lucide="mountain-snow" class="w-4 h-4"></i> OUTDOOR
+                            </div>
+                            <h4 class="font-serif-cn text-2xl text-white mb-2">攀岩 · 攀山与攀登</h4>
+                            <p class="text-gold-400 text-xs mb-3">中国香港攀山及攀登总会 · 二级运动员证（Level 2）</p>
+                            <p class="text-navy-200 text-sm leading-relaxed">从岩壁到山径，麦理浩径、凤凰山、狮子山……在不确定中评估风险、备好装备、一步一步抵达高点。岩壁与山野给的底气，也让我在配置决策时更沉得住气。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Marathon -->
+                <div class="group rounded-3xl overflow-hidden border border-gold-400/20 bg-navy-800/60 hover:border-gold-400/50 transition-all" data-aos="fade-up" data-aos-delay="80">
+                    <div class="grid sm:grid-cols-2">
+                        <div class="h-64 sm:h-auto overflow-hidden cursor-pointer gallery-item relative" data-gallery="assets/images/marathon-cert-2019.jpg" data-caption="2019 渣打中国香港马拉松 · 全马 42.195km 完赛成绩证明（05:41:51）">
+                            <img src="assets/images/marathon-dawn.jpg" alt="2019 渣打中国香港马拉松全马完赛成绩证明" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        </div>
+                        <div class="p-7 flex flex-col justify-center">
+                            <div class="flex items-center gap-2 text-gold-400 text-xs tracking-[0.2em] uppercase mb-3">
+                                <i data-lucide="footprints" class="w-4 h-4"></i> ENDURANCE
+                            </div>
+                            <h4 class="font-serif-cn text-2xl text-white mb-2">马拉松与越野跑 · 6 场完赛</h4>
+                            <p class="text-gold-400 text-xs mb-3">渣打中国香港马拉松全马与半马 · 嘉里中国香港街马</p>
+                            <p class="text-navy-200 text-sm leading-relaxed">已完赛 6 场马拉松，包括 42.195km 全程；也曾赴九寨沟在高原湖光间奔跑。长跑是最朴素的长期主义：不抢起跑，不惧漫长，稳住配速、按自己的节奏跑完全程。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Diving -->
+                <div class="group rounded-3xl overflow-hidden border border-court-400/20 bg-navy-800/60 hover:border-court-400/50 transition-all" data-aos="fade-up" data-aos-delay="140">
+                    <div class="grid sm:grid-cols-2">
+                        <div class="h-64 sm:h-auto overflow-hidden cursor-pointer gallery-item relative" data-gallery="assets/images/dive-turtle.jpg" data-caption="水下世界 · 与海龟同游（本人潜水实拍）">
+                            <img src="assets/images/dive-turtle.jpg" alt="潜水时在海底遇见海龟" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        </div>
+                        <div class="p-7 flex flex-col justify-center">
+                            <div class="flex items-center gap-2 text-court-300 text-xs tracking-[0.2em] uppercase mb-3">
+                                <i data-lucide="waves" class="w-4 h-4"></i> UNDERWATER
+                            </div>
+                            <h4 class="font-serif-cn text-2xl text-white mb-2">潜水 · OW 开放水域潜水员</h4>
+                            <p class="text-gold-400 text-xs mb-3">Open Water Diver 认证 · 与海龟同游</p>
+                            <p class="text-navy-200 text-sm leading-relaxed">潜入另一片世界，需要的是充分准备、冷静判断与对边界的敬畏。水面之上的严谨，到了水下同样是本能。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Surfing -->
+                <div class="group rounded-3xl overflow-hidden border border-clay-400/20 bg-navy-800/60 hover:border-clay-400/50 transition-all" data-aos="fade-up" data-aos-delay="200">
+                    <div class="grid sm:grid-cols-2">
+                        <div class="h-64 sm:h-auto overflow-hidden cursor-pointer gallery-item relative" data-gallery="assets/images/surf-bali-1.jpg" data-caption="巴厘岛 · 冲浪起乘（本人实拍）">
+                            <img src="assets/images/surf-bali-1.jpg" alt="Mandy 在巴厘岛冲浪" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        </div>
+                        <div class="p-7 flex flex-col justify-center">
+                            <div class="flex items-center gap-2 text-clay-300 text-xs tracking-[0.2em] uppercase mb-3">
+                                <i data-lucide="sun" class="w-4 h-4"></i> SURF
+                            </div>
+                            <h4 class="font-serif-cn text-2xl text-white mb-2">冲浪 · 与浪共舞</h4>
+                            <p class="text-gold-400 text-xs mb-3">巴厘岛的真实浪点 · 等待、起乘、平衡</p>
+                            <p class="text-navy-200 text-sm leading-relaxed">不是每一道浪都值得追，等对了时机，再起身平衡。冲浪教我的耐心，和长期投资 surprisingly 相似。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== Marathon Finisher Certificates & Highland Runs ===== -->
+            <div class="rounded-3xl border border-gold-400/20 bg-navy-950/60 p-6 lg:p-9 mb-12" data-aos="fade-up">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-7">
+                    <div>
+                        <span class="text-xs tracking-[0.25em] uppercase text-gold-400">Marathon Finisher · 6 Races</span>
+                        <h3 class="font-serif-cn text-2xl md:text-3xl text-white mt-2">完赛证书与路跑足迹</h3>
+                    </div>
+                    <span class="text-xs text-navy-300">上方为官方赛道照，下方为本人真实完赛成绩证明与奖牌 · 点击可查看大图</span>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-4 mb-6">
+                    <div class="relative rounded-2xl overflow-hidden aspect-[16/10] cursor-pointer gallery-item group border border-gold-400/20" data-gallery="assets/images/marathon-heart.jpg" data-caption="渣打中国香港马拉松 · 赛道比心（官方赛道照，本人实拍）">
+                        <img src="assets/images/marathon-heart.jpg" alt="Mandy 在渣打中国香港马拉松赛道上双手比心" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/75 to-transparent flex items-end p-4">
+                            <span class="text-xs text-white">赛道比心 · 渣打中国香港马拉松（官方赛道照）</span>
+                        </div>
+                    </div>
+                    <div class="relative rounded-2xl overflow-hidden aspect-[16/10] cursor-pointer gallery-item group border border-gold-400/20" data-gallery="assets/images/marathon-wave.jpg" data-caption="渣打中国香港马拉松 · 赛道挥手（官方赛道照，本人实拍）">
+                        <img src="assets/images/marathon-wave.jpg" alt="Mandy 在渣打中国香港马拉松赛道上张臂挥手" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/75 to-transparent flex items-end p-4">
+                            <span class="text-xs text-white">赛道挥手 · 渣打中国香港马拉松（官方赛道照）</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+                    <div class="rounded-2xl border border-gold-400/15 bg-navy-800/50 p-4">
+                        <div class="text-2xl font-serif-en font-bold text-gold-400">6</div>
+                        <div class="text-xs text-navy-200 mt-1">场马拉松完赛</div>
+                    </div>
+                    <div class="rounded-2xl border border-gold-400/15 bg-navy-800/50 p-4">
+                        <div class="text-2xl font-serif-en font-bold text-gold-400">42.195<span class="text-sm ml-1">km</span></div>
+                        <div class="text-xs text-navy-200 mt-1">2019 渣打香港全马</div>
+                    </div>
+                    <div class="rounded-2xl border border-gold-400/15 bg-navy-800/50 p-4">
+                        <div class="text-2xl font-serif-en font-bold text-gold-400">02:08:49</div>
+                        <div class="text-xs text-navy-200 mt-1">2025 渣打香港半马</div>
+                    </div>
+                    <div class="rounded-2xl border border-gold-400/15 bg-navy-800/50 p-4">
+                        <div class="text-2xl font-serif-en font-bold text-gold-400">2019–26</div>
+                        <div class="text-xs text-navy-200 mt-1">跨年度持续奔跑</div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+                    <div class="rounded-2xl overflow-hidden bg-navy-900 border border-gold-400/15 cursor-pointer gallery-item group" data-gallery="assets/images/marathon-cert-2019.jpg" data-caption="2019 渣打中国香港马拉松 · 全马 42.195km 完赛成绩证明（05:41:51）">
+                        <div class="aspect-[3/4] flex items-center justify-center p-2">
+                            <img src="assets/images/marathon-cert-2019.jpg" alt="2019 渣打中国香港马拉松全马成绩证明" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="px-3 py-2.5 border-t border-gold-400/10">
+                            <div class="text-xs text-white">2019 渣打香港全马</div>
+                            <div class="text-[11px] text-gold-300 mt-0.5">42.195km · 05:41:51</div>
+                        </div>
+                    </div>
+                    <div class="rounded-2xl overflow-hidden bg-navy-900 border border-gold-400/15 cursor-pointer gallery-item group" data-gallery="assets/images/marathon-cert-2024.jpg" data-caption="2024 渣打中国香港马拉松 · 半马完赛成绩证明（02:15:57）">
+                        <div class="aspect-[3/4] flex items-center justify-center p-2">
+                            <img src="assets/images/marathon-cert-2024.jpg" alt="2024 渣打中国香港马拉松半马成绩证明" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="px-3 py-2.5 border-t border-gold-400/10">
+                            <div class="text-xs text-white">2024 渣打香港半马</div>
+                            <div class="text-[11px] text-gold-300 mt-0.5">21.0975km · 02:15:57</div>
+                        </div>
+                    </div>
+                    <div class="rounded-2xl overflow-hidden bg-navy-900 border border-gold-400/15 cursor-pointer gallery-item group" data-gallery="assets/images/marathon-cert-2025.jpg" data-caption="2025 渣打中国香港马拉松 · 半马完赛成绩证明（02:08:49）">
+                        <div class="aspect-[3/4] flex items-center justify-center p-2">
+                            <img src="assets/images/marathon-cert-2025.jpg" alt="2025 渣打中国香港马拉松半马成绩证明" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="px-3 py-2.5 border-t border-gold-400/10">
+                            <div class="text-xs text-white">2025 渣打香港半马</div>
+                            <div class="text-[11px] text-gold-300 mt-0.5">21.0975km · 02:08:49</div>
+                        </div>
+                    </div>
+                    <div class="rounded-2xl overflow-hidden bg-navy-900 border border-gold-400/15 cursor-pointer gallery-item group" data-gallery="assets/images/streetathon-cert-2024.jpg" data-caption="2024 嘉里中国香港街马 · 半马完赛成绩证明（02:21:32）">
+                        <div class="aspect-[3/4] flex items-center justify-center p-2">
+                            <img src="assets/images/streetathon-cert-2024.jpg" alt="2024 嘉里中国香港街马半马成绩证明" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="px-3 py-2.5 border-t border-gold-400/10">
+                            <div class="text-xs text-white">2024 嘉里香港街马</div>
+                            <div class="text-[11px] text-gold-300 mt-0.5">21.0975km · 02:21:32</div>
+                        </div>
+                    </div>
+                    <div class="rounded-2xl overflow-hidden bg-navy-900 border border-gold-400/15 cursor-pointer gallery-item group" data-gallery="assets/images/marathon-medal-2019.jpg" data-caption="2019 渣打中国香港马拉松 · 完赛奖牌（42.195km）">
+                        <div class="aspect-[3/4] overflow-hidden">
+                            <img src="assets/images/marathon-medal-2019.jpg" alt="2019 渣打中国香港马拉松完赛奖牌" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="px-3 py-2.5 border-t border-gold-400/10">
+                            <div class="text-xs text-white">2019 全马奖牌</div>
+                            <div class="text-[11px] text-gold-300 mt-0.5">Standard Chartered HK</div>
+                        </div>
+                    </div>
+                    <div class="rounded-2xl overflow-hidden bg-navy-900 border border-gold-400/15 cursor-pointer gallery-item group" data-gallery="assets/images/streetathon-medal-2024.jpg" data-caption="2024 嘉里中国香港街马 · 半马完赛奖牌">
+                        <div class="aspect-[3/4] flex items-center justify-center p-2">
+                            <img src="assets/images/streetathon-medal-2024.jpg" alt="2024 嘉里中国香港街马半马完赛奖牌" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="px-3 py-2.5 border-t border-gold-400/10">
+                            <div class="text-xs text-white">2024 街马奖牌</div>
+                            <div class="text-[11px] text-gold-300 mt-0.5">Half Marathon Finisher</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== Highland Running & Himalaya Trek ===== -->
+            <div class="grid lg:grid-cols-2 gap-6 mb-20">
+                <div class="group rounded-3xl overflow-hidden border border-court-400/25 bg-navy-800/60 hover:border-court-400/55 transition-all" data-aos="fade-up">
+                    <div class="h-60 sm:h-72 overflow-hidden cursor-pointer gallery-item relative" data-gallery="assets/images/jiuzhaigou-run.jpg" data-caption="九寨沟 · 高原湖畔奔跑（氛围配图）">
+                        <img src="assets/images/jiuzhaigou-run.jpg" alt="九寨沟秋色湖畔奔跑" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/20 to-transparent"></div>
+                        <div class="absolute top-5 left-5 px-3 py-1 rounded-full bg-navy-950/60 backdrop-blur border border-court-400/30 text-xs text-court-300">2025 · 九寨沟</div>
+                        <div class="absolute bottom-5 left-6 right-6">
+                            <h4 class="font-serif-cn text-2xl text-white">在九寨沟，把脚步交给山与湖</h4>
+                            <p class="text-court-300 text-xs mt-1">高原奔跑 · 秋色、栈道与海子</p>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-5">
+                        <p class="text-navy-200 text-sm leading-relaxed">把马拉松的配速带进九寨沟的湖光山色里，在海拔与温差之间重新感受呼吸的节奏。跑过不同的地形，才更懂得「因地制宜」四个字的分量。</p>
+                        <span class="inline-block text-[11px] text-navy-300 mt-3">* 本图为氛围配图，非本人实拍</span>
+                    </div>
+                </div>
+                <div class="group rounded-3xl overflow-hidden border border-gold-400/25 bg-navy-800/60 hover:border-gold-400/55 transition-all" data-aos="fade-up" data-aos-delay="80">
+                    <div class="h-60 sm:h-72 overflow-hidden cursor-pointer gallery-item relative" data-gallery="assets/images/nepal-abc.jpg" data-caption="尼泊尔 · 安纳普尔纳大本营 ABC 徒步（氛围配图）">
+                        <img src="assets/images/nepal-abc.jpg" alt="尼泊尔安纳普尔纳大本营雪山与经幡" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/20 to-transparent"></div>
+                        <div class="absolute top-5 left-5 px-3 py-1 rounded-full bg-navy-950/60 backdrop-blur border border-gold-400/30 text-xs text-gold-300">2025 · 尼泊尔 ABC</div>
+                        <div class="absolute bottom-5 left-6 right-6">
+                            <h4 class="font-serif-cn text-2xl text-white">尼泊尔 ABC · 走向喜马拉雅</h4>
+                            <p class="text-gold-300 text-xs mt-1">Annapurna Base Camp Trek · 博卡拉出发</p>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-5">
+                        <p class="text-navy-200 text-sm leading-relaxed">从博卡拉一路徒步抵达安纳普尔纳大本营，也在尼泊尔完成 ITF 国际网联 PTC 教练课程。长线徒步考量的不是一时冲刺，而是体能分配、风险预案与一步一步的兑现。</p>
+                        <span class="inline-block text-[11px] text-navy-300 mt-3">* 本图为氛围配图，非本人实拍</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== Part B: Around the World ===== -->
+            <div class="flex items-end justify-between mb-8" data-aos="fade-up">
+                <div>
+                    <span class="text-xs tracking-[0.25em] uppercase text-gold-400">Around the World</span>
+                    <h3 class="font-serif-cn text-2xl md:text-3xl text-white mt-2">环游世界 · 足迹与视野</h3>
+                </div>
+                <span class="hidden sm:block text-xs text-navy-300">跨地域生活，才有跨地域的视野</span>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-6 lg:gap-8 mb-12">
+                <!-- Australia -->
+                <div class="group rounded-3xl overflow-hidden border border-gold-400/25 bg-navy-800/60 hover:border-gold-400/55 transition-all" data-aos="fade-up">
+                    <div class="h-60 sm:h-72 overflow-hidden cursor-pointer gallery-item relative" data-gallery="assets/images/australia-coast.jpg" data-caption="澳大利亚东海岸 · 阳光与沙滩（氛围配图）">
+                        <img src="assets/images/australia-coast.jpg" alt="澳大利亚东海岸阳光沙滩" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/20 to-transparent"></div>
+                        <div class="absolute top-5 left-5 px-3 py-1 rounded-full bg-navy-950/60 backdrop-blur border border-gold-400/30 text-xs text-gold-300">WORK &amp; LIFE · 澳大利亚</div>
+                        <div class="absolute bottom-5 left-6 right-6">
+                            <h4 class="font-serif-cn text-2xl md:text-3xl text-white">🇦🇺 澳大利亚 · 东海岸的阳光</h4>
+                            <p class="text-gold-300 text-xs mt-1">Sydney · Blue Mountains · Brisbane · Cairns · Whitsundays · Melbourne</p>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-5">
+                        <p class="text-navy-200 text-sm leading-relaxed">曾于澳大利亚工作与旅居，沿着东海岸从悉尼、蓝山一路向北到布里斯班、凯恩斯与圣灵群岛，也到过墨尔本。阳光、沙滩、国家公园与公路旅行，让我真正习惯用另一种节奏看世界，也建立起对海外生活与跨境语境的切身理解。</p>
+                        <div class="flex flex-wrap gap-1.5 mt-4">
+                            <span class="text-[11px] px-2.5 py-1 rounded-full bg-gold-400/10 text-gold-300">悉尼</span>
+                            <span class="text-[11px] px-2.5 py-1 rounded-full bg-gold-400/10 text-gold-300">蓝山</span>
+                            <span class="text-[11px] px-2.5 py-1 rounded-full bg-gold-400/10 text-gold-300">布里斯班</span>
+                            <span class="text-[11px] px-2.5 py-1 rounded-full bg-gold-400/10 text-gold-300">凯恩斯</span>
+                            <span class="text-[11px] px-2.5 py-1 rounded-full bg-gold-400/10 text-gold-300">圣灵群岛</span>
+                            <span class="text-[11px] px-2.5 py-1 rounded-full bg-gold-400/10 text-gold-300">墨尔本</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Canada -->
+                <div class="group rounded-3xl overflow-hidden border border-clay-400/25 bg-navy-800/60 hover:border-clay-400/55 transition-all" data-aos="fade-up" data-aos-delay="80">
+                    <div class="h-60 sm:h-72 overflow-hidden cursor-pointer gallery-item relative" data-gallery="assets/images/canada-maple.jpg" data-caption="加拿大 · 枫叶季湖光（氛围配图）">
+                        <img src="assets/images/canada-maple.jpg" alt="加拿大秋季枫叶与湖景" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/20 to-transparent"></div>
+                        <div class="absolute top-5 left-5 px-3 py-1 rounded-full bg-navy-950/60 backdrop-blur border border-clay-400/30 text-xs text-clay-300">2023 秋 · 枫叶之旅</div>
+                        <div class="absolute bottom-5 left-6 right-6">
+                            <h4 class="font-serif-cn text-2xl md:text-3xl text-white">🍁 加拿大 · 一路向北的枫叶</h4>
+                            <p class="text-clay-300 text-xs mt-1">Toronto · Ottawa · Kingston · Montréal · Québec · Laurentides</p>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-5">
+                        <p class="text-navy-200 text-sm leading-relaxed">赶在秋色最浓的时候，走过多伦多、渥太华、金斯顿，深入蒙特利尔、魁北克城与洛朗第的枫林，也在尼亚加拉听水声轰鸣。不同语言与文化的交界，让「多元视角」不再是概念。</p>
+                        <div class="flex flex-wrap gap-1.5 mt-4">
+                            <span class="text-[11px] px-2.5 py-1 rounded-full bg-clay-400/10 text-clay-300">多伦多</span>
+                            <span class="text-[11px] px-2.5 py-1 rounded-full bg-clay-400/10 text-clay-300">渥太华</span>
+                            <span class="text-[11px] px-2.5 py-1 rounded-full bg-clay-400/10 text-clay-300">蒙特利尔</span>
+                            <span class="text-[11px] px-2.5 py-1 rounded-full bg-clay-400/10 text-clay-300">魁北克城</span>
+                            <span class="text-[11px] px-2.5 py-1 rounded-full bg-clay-400/10 text-clay-300">尼亚加拉</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- USA -->
+                <div class="group rounded-3xl overflow-hidden border border-gold-400/25 bg-navy-800/60 hover:border-gold-400/55 transition-all" data-aos="fade-up" data-aos-delay="140">
+                    <div class="h-60 sm:h-72 overflow-hidden cursor-pointer gallery-item relative" data-gallery="assets/images/usa-newyork.jpg" data-caption="美国 · 纽约曼哈顿天际线（氛围配图）">
+                        <img src="assets/images/usa-newyork.jpg" alt="美国纽约曼哈顿天际线" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/20 to-transparent"></div>
+                        <div class="absolute top-5 left-5 px-3 py-1 rounded-full bg-navy-950/60 backdrop-blur border border-gold-400/30 text-xs text-gold-300">WORK &amp; TRAVEL · 美国</div>
+                        <div class="absolute bottom-5 left-6 right-6">
+                            <h4 class="font-serif-cn text-2xl md:text-3xl text-white">🗽 美国 · 纽约、华盛顿与大西洋</h4>
+                            <p class="text-gold-300 text-xs mt-1">New York · Washington, D.C. · Ocean City · Atlantic City · Niagara</p>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-5">
+                        <p class="text-navy-200 text-sm leading-relaxed">曾赴美国工作与学习，在纽约与华盛顿感受全球金融与政治的心跳，也去 Ocean City 和大西洋城吹海风、走木栈道。从都会的快节奏到大西洋的辽阔，恰好也是我对「增长与从容」的理解。</p>
+                        <div class="flex flex-wrap gap-1.5 mt-4">
+                            <span class="text-[11px] px-2.5 py-1 rounded-full bg-gold-400/10 text-gold-300">纽约</span>
+                            <span class="text-[11px] px-2.5 py-1 rounded-full bg-gold-400/10 text-gold-300">华盛顿</span>
+                            <span class="text-[11px] px-2.5 py-1 rounded-full bg-gold-400/10 text-gold-300">Ocean City</span>
+                            <span class="text-[11px] px-2.5 py-1 rounded-full bg-gold-400/10 text-gold-300">大西洋城</span>
+                            <span class="text-[11px] px-2.5 py-1 rounded-full bg-gold-400/10 text-gold-300">尼亚加拉瀑布</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hong Kong & Beyond -->
+                <div class="group rounded-3xl overflow-hidden border border-court-400/25 bg-navy-800/60 hover:border-court-400/55 transition-all" data-aos="fade-up" data-aos-delay="200">
+                    <div class="h-60 sm:h-72 overflow-hidden cursor-pointer gallery-item relative" data-gallery="assets/images/hk-harbour.jpg" data-caption="中国香港 · 维港天际线">
+                        <img src="assets/images/hk-harbour.jpg" alt="中国香港维多利亚港" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/20 to-transparent"></div>
+                        <div class="absolute top-5 left-5 px-3 py-1 rounded-full bg-navy-950/60 backdrop-blur border border-court-400/30 text-xs text-court-300">HOME BASE · 十年</div>
+                        <div class="absolute bottom-5 left-6 right-6">
+                            <h4 class="font-serif-cn text-2xl md:text-3xl text-white">🇭🇰 中国香港 · 我的坐标</h4>
+                            <p class="text-court-300 text-xs mt-1">Hong Kong, China · 巴黎 · 巴厘岛 · 尼泊尔</p>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-5">
+                        <p class="text-navy-200 text-sm leading-relaxed">在这座城市生活与工作十年，既熟悉本地金融脉络与规则，也习惯站在连接世界的交汇点上看问题；而巴黎的从容、巴厘岛的海浪与尼泊尔的球场，则让这张世界地图更完整。</p>
+                        <div class="flex flex-wrap gap-1.5 mt-4">
+                            <span class="text-[11px] px-2.5 py-1 rounded-full bg-court-400/10 text-court-300">中国香港</span>
+                            <span class="text-[11px] px-2.5 py-1 rounded-full bg-court-400/10 text-court-300">巴黎</span>
+                            <span class="text-[11px] px-2.5 py-1 rounded-full bg-court-400/10 text-court-300">巴厘岛</span>
+                            <span class="text-[11px] px-2.5 py-1 rounded-full bg-court-400/10 text-court-300">尼泊尔</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Atlantic coast atmosphere banner -->
+            <div class="relative rounded-3xl overflow-hidden border border-gold-400/20 mb-14 cursor-pointer gallery-item group h-56 sm:h-72" data-gallery="assets/images/atlantic-coast.jpg" data-caption="美国大西洋海岸 · Ocean City / Atlantic City 木栈道日落（氛围配图）" data-aos="fade-up">
+                <img src="assets/images/atlantic-coast.jpg" alt="美国大西洋海岸木栈道日落" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                <div class="absolute inset-0 bg-gradient-to-r from-navy-950/85 via-navy-950/40 to-transparent"></div>
+                <div class="absolute inset-0 flex items-center px-8 sm:px-14 max-w-3xl">
+                    <div>
+                        <span class="text-xs tracking-[0.25em] uppercase text-gold-400">Atlantic Coast</span>
+                        <h4 class="font-serif-cn text-2xl sm:text-4xl text-white mt-3 leading-snug">从 Manhattan 的灯火，<br>到大西洋木栈道的落日</h4>
+                        <p class="text-navy-100 text-sm mt-4 leading-relaxed">纽约的锋芒、华盛顿的沉稳、Ocean City 与 Atlantic City 的海风——旅程让人既看得见格局，也留得住松弛。</p>
+                        <span class="inline-block text-[11px] text-navy-300 mt-3">* 本横幅为氛围配图，非本人实拍</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Travel moments gallery (mostly real photos) -->
+            <div class="rounded-3xl border border-gold-400/15 bg-navy-950/60 p-6 lg:p-8" data-aos="fade-up">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
+                    <div>
+                        <span class="text-xs tracking-[0.25em] uppercase text-gold-400">Moments Around the World</span>
+                        <h3 class="font-serif-cn text-xl text-white mt-1">旅途、山海与水下片段</h3>
+                    </div>
+                    <span class="text-xs text-navy-300">点击图片可查看大图 · 标注「氛围配图」者为示意</span>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <div class="relative rounded-2xl overflow-hidden aspect-[4/3] cursor-pointer gallery-item group" data-gallery="assets/images/surf-bali-1.jpg" data-caption="巴厘岛 · 冲浪起乘（本人实拍）">
+                        <img src="assets/images/surf-bali-1.jpg" alt="Mandy 在巴厘岛冲浪" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 to-transparent flex items-end p-3"><span class="text-xs text-white">🏄 巴厘岛 · 冲浪</span></div>
+                    </div>
+                    <div class="relative rounded-2xl overflow-hidden aspect-[4/3] cursor-pointer gallery-item group" data-gallery="assets/images/surf-bali-2.jpg" data-caption="巴厘岛 · 浪尖平衡（本人实拍）">
+                        <img src="assets/images/surf-bali-2.jpg" alt="巴厘岛冲浪起乘瞬间" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 to-transparent flex items-end p-3"><span class="text-xs text-white">🌊 巴厘岛 · 浪尖</span></div>
+                    </div>
+                    <div class="relative rounded-2xl overflow-hidden aspect-[4/3] cursor-pointer gallery-item group" data-gallery="assets/images/dive-turtle.jpg" data-caption="水下 · 与海龟同游（本人潜水实拍）">
+                        <img src="assets/images/dive-turtle.jpg" alt="潜水时看到海龟" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 to-transparent flex items-end p-3"><span class="text-xs text-white">🤿 水下 · 海龟</span></div>
+                    </div>
+                    <div class="relative rounded-2xl overflow-hidden aspect-[4/3] cursor-pointer gallery-item group" data-gallery="assets/images/dive-diver.jpg" data-caption="水下 · OW 开放水域潜水（本人实拍）">
+                        <img src="assets/images/dive-diver.jpg" alt="Mandy 潜水水下影像" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 to-transparent flex items-end p-3"><span class="text-xs text-white">🤿 OW 潜水</span></div>
+                    </div>
+                    <div class="relative rounded-2xl overflow-hidden aspect-[4/3] cursor-pointer gallery-item group" data-gallery="assets/images/travel-maple-leaf.jpg" data-caption="秋日枫叶 · 枫叶之旅实拍">
+                        <img src="assets/images/travel-maple-leaf.jpg" alt="秋日金黄枫叶" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 to-transparent flex items-end p-3"><span class="text-xs text-white">🍁 枫叶季</span></div>
+                    </div>
+                    <div class="relative rounded-2xl overflow-hidden aspect-[4/3] cursor-pointer gallery-item group" data-gallery="assets/images/hk-hike-sign.jpg" data-caption="中国香港 · 麦理浩径（本人实拍）">
+                        <img src="assets/images/hk-hike-sign.jpg" alt="中国香港麦理浩径指示牌" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 to-transparent flex items-end p-3"><span class="text-xs text-white">🥾 麦理浩径</span></div>
+                    </div>
+                    <div class="relative rounded-2xl overflow-hidden aspect-[4/3] cursor-pointer gallery-item group" data-gallery="assets/images/hk-lantau-peak.jpg" data-caption="中国香港 · 凤凰山 934m（本人实拍）">
+                        <img src="assets/images/hk-lantau-peak.jpg" alt="中国香港凤凰山海拔934米标牌" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 to-transparent flex items-end p-3"><span class="text-xs text-white">⛰️ 凤凰山 934m</span></div>
+                    </div>
+                    <div class="relative rounded-2xl overflow-hidden aspect-[4/3] cursor-pointer gallery-item group" data-gallery="assets/images/travel-paris.jpg" data-caption="巴黎 · 卢浮宫">
+                        <img src="assets/images/travel-paris.jpg" alt="巴黎卢浮宫与五环标志" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 to-transparent flex items-end p-3"><span class="text-xs text-white">🇫🇷 巴黎</span></div>
+                    </div>
+                    <div class="relative rounded-2xl overflow-hidden aspect-[4/3] cursor-pointer gallery-item group" data-gallery="assets/images/travel-bali.jpg" data-caption="巴厘岛 · 悬崖树屋">
+                        <img src="assets/images/travel-bali.jpg" alt="海岛悬崖树屋" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 to-transparent flex items-end p-3"><span class="text-xs text-white">🌴 巴厘岛</span></div>
+                    </div>
+                    <div class="relative rounded-2xl overflow-hidden aspect-[4/3] cursor-pointer gallery-item group" data-gallery="assets/images/tennis-coach-cert.jpg" data-caption="尼泊尔 · ITF PTC 教练认证">
+                        <img src="assets/images/tennis-coach-cert.jpg" alt="尼泊尔 ITF 网球教练认证合影" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 to-transparent flex items-end p-3"><span class="text-xs text-white">🎾 尼泊尔 · ITF</span></div>
+                    </div>
+                    <div class="relative rounded-2xl overflow-hidden aspect-[4/3] cursor-pointer gallery-item group" data-gallery="assets/images/australia-coast.jpg" data-caption="澳大利亚东海岸 · 阳光沙滩（氛围配图）">
+                        <img src="assets/images/australia-coast.jpg" alt="澳大利亚东海岸海滩" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 to-transparent flex items-end p-3"><span class="text-xs text-white">🇦🇺 澳洲 · 氛围配图</span></div>
+                    </div>
+                    <div class="relative rounded-2xl overflow-hidden aspect-[4/3] cursor-pointer gallery-item group" data-gallery="assets/images/usa-newyork.jpg" data-caption="美国纽约 · 天际线（氛围配图）">
+                        <img src="assets/images/usa-newyork.jpg" alt="纽约曼哈顿天际线" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 to-transparent flex items-end p-3"><span class="text-xs text-white">🗽 纽约 · 氛围配图</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== Contact Section ==================== -->
     <section id="contact" class="relative py-24 lg:py-32 bg-gradient-to-b from-navy-950 to-navy-900">
         <div class="max-w-7xl mx-auto px-6 lg:px-12">
             <div class="text-center mb-16" data-aos="fade-up">
@@ -534,7 +1135,7 @@
                     开启您的 <span class="text-gold-400">财富之旅</span>
                 </h2>
                 <p class="text-navy-200 mt-6 max-w-2xl mx-auto leading-relaxed">
-                    扫描二维码添加微信，或直接联系预约一对一专业咨询
+                    扫描二维码添加微信，预约一对一专业咨询；也欢迎聊网球、攀岩、马拉松、潜水与旅途见闻
                 </p>
             </div>
 
@@ -578,7 +1179,7 @@
                             </div>
                             <div>
                                 <div class="text-gold-400 text-xs tracking-wider mb-1 uppercase">Service Area</div>
-                                <div class="text-white font-medium">Hong Kong · 中国香港</div>
+                                <div class="text-white font-medium">Hong Kong, China · 中国香港</div>
                                 <div class="text-navy-200 text-sm mt-1">提供跨境全球资产配置服务</div>
                             </div>
                         </div>
@@ -597,7 +1198,7 @@
                         </div>
                     </div>
 
-                    <div class="p-6 bg-gradient-to-r from-gold-400/10 to-gold-400/5 border border-gold-400/30 rounded-2xl">
+                    <div class="p-6 bg-gradient-to-r from-gold-400/10 to-clay-400/5 border border-gold-400/30 rounded-2xl">
                         <div class="flex items-center gap-3 mb-3">
                             <i data-lucide="gift" class="w-5 h-5 text-gold-400"></i>
                             <span class="text-gold-400 font-semibold">首次咨询免费</span>
@@ -611,7 +1212,7 @@
         </div>
     </section>
 
-    <!-- Footer -->
+    <!-- ==================== Footer ==================== -->
     <footer class="bg-navy-950 border-t border-gold-400/20 py-12">
         <div class="max-w-7xl mx-auto px-6 lg:px-12">
             <div class="grid md:grid-cols-3 gap-8 items-center">
@@ -620,20 +1221,22 @@
                         <div class="w-10 h-10 rounded-full bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center font-serif-en font-bold text-navy-950">M</div>
                         <div>
                             <div class="font-serif-cn text-gold-400 text-lg font-semibold">向曼鹂 Mandy</div>
-                            <div class="text-[10px] tracking-[0.3em] text-navy-300 uppercase">Wealth Management</div>
+                            <div class="text-[10px] tracking-[0.3em] text-navy-300 uppercase">Wealth Management &amp; Beyond</div>
                         </div>
                     </div>
                     <p class="text-sm text-navy-300 leading-relaxed">
-                        专业的财富管理顾问，<br>为您的财富保驾护航。
+                        专业立身，热爱立心。<br>为您的财富与人生保驾护航。
                     </p>
                 </div>
 
                 <div class="text-center">
                     <div class="text-xs text-navy-300 tracking-wider uppercase mb-3">Quick Links</div>
-                    <div class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm">
+                    <div class="flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm">
                         <a href="#about" class="text-navy-200 hover:text-gold-400 transition-colors">关于我</a>
-                        <a href="#services" class="text-navy-200 hover:text-gold-400 transition-colors">服务</a>
+                        <a href="#services" class="text-navy-200 hover:text-gold-400 transition-colors">财富管理</a>
                         <a href="#credentials" class="text-navy-200 hover:text-gold-400 transition-colors">资质</a>
+                        <a href="#tennis" class="text-navy-200 hover:text-clay-300 transition-colors">球场人生</a>
+                        <a href="#life" class="text-navy-200 hover:text-court-300 transition-colors">山野与世界</a>
                         <a href="#contact" class="text-navy-200 hover:text-gold-400 transition-colors">联系</a>
                     </div>
                 </div>
@@ -655,9 +1258,20 @@
     </footer>
 
     <!-- Back to top button -->
-    <button id="back-to-top" class="fixed bottom-8 right-8 w-12 h-12 bg-gold-400 hover:bg-gold-500 text-navy-950 rounded-full shadow-lg shadow-gold-400/30 flex items-center justify-center opacity-0 pointer-events-none transition-all z-50">
+    <button id="back-to-top" class="fixed bottom-8 right-8 w-12 h-12 bg-gold-400 hover:bg-gold-500 text-navy-950 rounded-full shadow-lg shadow-gold-400/30 flex items-center justify-center opacity-0 pointer-events-none transition-all z-50" aria-label="返回顶部">
         <i data-lucide="chevron-up" class="w-6 h-6"></i>
     </button>
+
+    <!-- Lightbox modal -->
+    <div id="lightbox" class="fixed inset-0 z-[100] hidden items-center justify-center bg-navy-950/95 backdrop-blur-md p-4" role="dialog" aria-modal="true">
+        <button id="lightbox-close" class="absolute top-6 right-6 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors" aria-label="关闭">
+            <i data-lucide="x" class="w-6 h-6"></i>
+        </button>
+        <div class="max-w-4xl max-h-full flex flex-col items-center">
+            <img id="lightbox-img" src="" alt="" class="max-h-[80vh] max-w-full object-contain rounded-2xl shadow-2xl">
+            <p id="lightbox-caption" class="mt-4 text-sm text-gold-300 text-center font-serif-cn"></p>
+        </div>
+    </div>
 
     <script src="assets/js/main.js"></script>
 </body>

@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>向曼鹂 Mandy | 财富管理 · 香港保险 · 境外资产配置</title>
+    <meta name="description" content="向曼鹂 Mandy - MDRT百万圆桌会员，财富管理经理，高净值业务顾问。香港永居10年金融行业从业经验，专注于香港保险、境外资产配置、家族办公室服务。">
+    <meta name="keywords" content="向曼鹂,Mandy,香港保险,财富管理,境外资产配置,家族办公室,MDRT,高净值,理财顾问">
+    <meta name="author" content="Mandy Xiang 向曼鹂">
+    <meta property="og:title" content="向曼鹂 Mandy | 财富管理专家">
+    <meta property="og:description" content="MDRT百万圆桌会员 · 财富管理经理 · 高净值业务顾问">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/portrait.jpg">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230a1f3d'/%3E%3Ctext x='50' y='65' font-family='serif' font-size='50' fill='%23d4af37' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500;600;700;900&family=Playfair+Display:wght@400;500;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            50: '#eef2f7',
+                            100: '#d6e0ed',
+                            200: '#a8c0d8',
+                            300: '#7a9fc2',
+                            400: '#4d7eac',
+                            500: '#2a5d8f',
+                            600: '#1a4a7a',
+                            700: '#0f3561',
+                            800: '#0a2549',
+                            900: '#061a35',
+                            950: '#030f20',
+                        },
+                        gold: {
+                            50: '#fbf8ed',
+                            100: '#f6efd3',
+                            200: '#eddfa7',
+                            300: '#e3cf7b',
+                            400: '#d4af37',
+                            500: '#c89e2a',
+                            600: '#a87a1f',
+                            700: '#8a5e1c',
+                            800: '#724c1d',
+                            900: '#604019',
+                        }
+                    },
+                    fontFamily: {
+                        'serif-cn': ['Noto Serif SC', 'serif'],
+                        'serif-en': ['Playfair Display', 'serif'],
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-navy-950 text-white font-sans antialiased overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 py-4 flex items-center justify-between">
+            <a href="#home" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center font-serif-en font-bold text-navy-950 text-lg group-hover:scale-110 transition-transform">M</div>
+                <div class="leading-tight">
+                    <div class="font-serif-cn text-gold-400 text-lg font-semibold">向曼鹂</div>
+                    <div class="text-[10px] tracking-[0.3em] text-navy-200 uppercase">Mandy Xiang</div>
+                </div>
+            </a>
+            <div class="hidden md:flex items-center gap-8 text-sm">
+                <a href="#home" class="hover:text-gold-400 transition-colors">首页</a>
+                <a href="#about" class="hover:text-gold-400 transition-colors">关于我</a>
+                <a href="#services" class="hover:text-gold-400 transition-colors">服务范围</a>
+                <a href="#credentials" class="hover:text-gold-400 transition-colors">专业资质</a>
+                <a href="#contact" class="hover:text-gold-400 transition-colors">联系咨询</a>
+            </div>
+            <a href="#contact" class="hidden md:flex items-center gap-2 px-5 py-2 bg-gold-400 hover:bg-gold-500 text-navy-950 text-sm font-medium rounded-full transition-all hover:scale-105">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span>预约咨询</span>
+            </a>
+            <button id="mobile-menu-btn" class="md:hidden text-gold-400">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-900/95 backdrop-blur-lg border-t border-gold-400/20">
+            <div class="px-6 py-4 flex flex-col gap-4 text-sm">
+                <a href="#home" class="hover:text-gold-400 transition-colors py-2">首页</a>
+                <a href="#about" class="hover:text-gold-400 transition-colors py-2">关于我</a>
+                <a href="#services" class="hover:text-gold-400 transition-colors py-2">服务范围</a>
+                <a href="#credentials" class="hover:text-gold-400 transition-colors py-2">专业资质</a>
+                <a href="#contact" class="hover:text-gold-400 transition-colors py-2">联系咨询</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center overflow-hidden">
+        <!-- Background pattern -->
+        <div class="absolute inset-0 hero-bg"></div>
+        <div class="absolute inset-0 wave-pattern opacity-30"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-12 w-full pt-24 pb-12">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Left content -->
+                <div class="lg:col-span-7 space-y-8" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 bg-gold-400/10 border border-gold-400/30 rounded-full">
+                        <span class="w-2 h-2 bg-gold-400 rounded-full animate-pulse"></span>
+                        <span class="text-gold-400 text-xs tracking-[0.2em] uppercase font-medium">MDRT Million Dollar Round Table</span>
+                    </div>
+
+                    <div>
+                        <h1 class="font-serif-cn text-5xl md:text-7xl lg:text-8xl font-bold leading-tight">
+                            <span class="block text-white">向曼鹂</span>
+                            <span class="block text-gold-400 font-serif-en text-3xl md:text-5xl lg:text-6xl font-medium mt-2 tracking-wide">Mandy Xiang</span>
+                        </h1>
+                    </div>
+
+                    <p class="text-xl md:text-2xl text-navy-200 font-serif-cn font-light leading-relaxed max-w-2xl">
+                        财富管理 · 香港保险 · 境外资产配置
+                    </p>
+
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-4 py-2 bg-navy-800/60 backdrop-blur border border-gold-400/20 rounded-full text-sm">
+                            <span class="text-gold-400">●</span> 理财经理
+                        </span>
+                        <span class="px-4 py-2 bg-navy-800/60 backdrop-blur border border-gold-400/20 rounded-full text-sm">
+                            <span class="text-gold-400">●</span> 高净值业务顾问
+                        </span>
+                        <span class="px-4 py-2 bg-navy-800/60 backdrop-blur border border-gold-400/20 rounded-full text-sm">
+                            <span class="text-gold-400">●</span> MDRT 会员
+                        </span>
+                    </div>
+
+                    <div class="flex flex-wrap gap-4 pt-4">
+                        <a href="#contact" class="group inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-gold-400 to-gold-500 text-navy-950 font-semibold rounded-full hover:scale-105 transition-all shadow-lg shadow-gold-400/30">
+                            <span>立即预约咨询</span>
+                            <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                        <a href="#services" class="inline-flex items-center gap-2 px-8 py-4 border border-gold-400/40 text-gold-400 rounded-full hover:bg-gold-400/10 transition-all">
+                            <span>了解服务</span>
+                            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+
+                    <!-- Stats -->
+                    <div class="grid grid-cols-3 gap-6 pt-8 border-t border-gold-400/20">
+                        <div>
+                            <div class="text-3xl md:text-4xl font-serif-en font-bold text-gold-400" data-count="10">10+</div>
+                            <div class="text-xs text-navy-200 mt-1 tracking-wider">年行业经验</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl md:text-4xl font-serif-en font-bold text-gold-400">2</div>
+                            <div class="text-xs text-navy-200 mt-1 tracking-wider">硕士学位</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl md:text-4xl font-serif-en font-bold text-gold-400">MDRT</div>
+                            <div class="text-xs text-navy-200 mt-1 tracking-wider">百万圆桌会员</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Portrait -->
+                <div class="lg:col-span-5 flex justify-center" data-aos="fade-left" data-aos-duration="1200">
+                    <div class="relative">
+                        <!-- Decorative frame -->
+                        <div class="absolute -inset-4 bg-gradient-to-br from-gold-400/20 via-transparent to-gold-400/20 rounded-3xl blur-2xl"></div>
+                        <div class="absolute -top-6 -right-6 w-24 h-24 border-t-2 border-r-2 border-gold-400/60 rounded-tr-3xl"></div>
+                        <div class="absolute -bottom-6 -left-6 w-24 h-24 border-b-2 border-l-2 border-gold-400/60 rounded-bl-3xl"></div>
+
+                        <div class="relative w-72 h-96 md:w-96 md:h-[28rem] rounded-3xl overflow-hidden border-2 border-gold-400/30 shadow-2xl shadow-gold-400/20">
+                            <img src="assets/images/portrait.jpg" alt="向曼鹂 Mandy - 财富管理专家" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-navy-950/40 via-transparent to-transparent"></div>
+                        </div>
+
+                        <!-- Floating MDRT Badge -->
+                        <div class="absolute -top-4 -left-4 w-28 h-28 bg-gradient-to-br from-navy-800 to-navy-900 border-2 border-gold-400 rounded-full flex flex-col items-center justify-center shadow-xl">
+                            <div class="text-[9px] text-gold-400 tracking-widest">MDRT</div>
+                            <div class="w-12 h-12 rounded-full border-2 border-gold-400/60 flex items-center justify-center my-1">
+                                <i data-lucide="award" class="w-6 h-6 text-gold-400"></i>
+                            </div>
+                            <div class="text-[8px] text-gold-400/80 text-center leading-tight">QUALIFIED<br>MEMBER</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce">
+            <span class="text-xs text-gold-400 tracking-widest">SCROLL</span>
+            <i data-lucide="chevron-down" class="w-5 h-5 text-gold-400"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="relative py-24 lg:py-32 bg-navy-900">
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute inset-0" style="background-image: radial-gradient(circle at 2px 2px, #d4af37 1px, transparent 0); background-size: 40px 40px;"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-6 lg:px-12">
+            <!-- Section header -->
+            <div class="text-center mb-20" data-aos="fade-up">
+                <div class="inline-flex items-center gap-3 mb-4">
+                    <div class="w-12 h-px bg-gold-400"></div>
+                    <span class="text-gold-400 text-sm tracking-[0.3em] uppercase">About Me</span>
+                    <div class="w-12 h-px bg-gold-400"></div>
+                </div>
+                <h2 class="font-serif-cn text-4xl md:text-5xl lg:text-6xl font-bold">
+                    值得信赖的<br><span class="text-gold-400">财富管理专家</span>
+                </h2>
+                <p class="text-navy-200 mt-6 max-w-2xl mx-auto leading-relaxed">
+                    融合国际教育背景与香港本土金融经验，为高净值客户提供专业、稳健的全球资产配置方案
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Left: Education -->
+                <div class="space-y-6" data-aos="fade-right">
+                    <div class="bg-gradient-to-br from-navy-800 to-navy-900 border border-gold-400/20 rounded-2xl p-8 hover:border-gold-400/50 transition-all">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-gold-400/10 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="graduation-cap" class="w-6 h-6 text-gold-400"></i>
+                            </div>
+                            <div>
+                                <div class="flex items-center gap-2 mb-2">
+                                    <h3 class="font-serif-cn text-xl font-semibold text-white">香港浸会大学</h3>
+                                    <span class="text-2xl">🇭🇰</span>
+                                </div>
+                                <p class="text-gold-400 font-serif-cn text-sm">传媒硕士</p>
+                                <p class="text-navy-200 text-sm mt-2">Master of Communication, Hong Kong Baptist University</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-navy-800 to-navy-900 border border-gold-400/20 rounded-2xl p-8 hover:border-gold-400/50 transition-all">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-gold-400/10 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="graduation-cap" class="w-6 h-6 text-gold-400"></i>
+                            </div>
+                            <div>
+                                <div class="flex items-center gap-2 mb-2">
+                                    <h3 class="font-serif-cn text-xl font-semibold text-white">美国费尔菲尔德大学</h3>
+                                    <span class="text-2xl">🇺🇸</span>
+                                </div>
+                                <p class="text-gold-400 font-serif-cn text-sm">商业分析硕士</p>
+                                <p class="text-navy-200 text-sm mt-2">Master of Business Analytics, Fairfield University, USA</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-gold-400/10 to-navy-800 border border-gold-400/30 rounded-2xl p-8">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-gold-400/20 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="briefcase" class="w-6 h-6 text-gold-400"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-serif-cn text-xl font-semibold text-white mb-2">香港永居 · 10年深耕</h3>
+                                <p class="text-navy-200 text-sm leading-relaxed">
+                                    香港永久居民，深耕金融行业十年，精通香港保险市场、跨境资产配置及家族财富传承规划。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Philosophy -->
+                <div class="space-y-6" data-aos="fade-left">
+                    <div class="relative">
+                        <i data-lucide="quote" class="absolute -top-4 -left-4 w-16 h-16 text-gold-400/20"></i>
+                        <blockquote class="relative font-serif-cn text-2xl md:text-3xl text-white font-light leading-relaxed pl-8">
+                            "财富的真谛不在于数字的累积，而在于它能为我们所爱的人带来长久的安心与自由。"
+                        </blockquote>
+                        <div class="mt-6 pl-8 text-gold-400 font-serif-cn">— 向曼鹂 Mandy</div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4 mt-12">
+                        <div class="text-center p-6 bg-navy-800/50 rounded-2xl border border-gold-400/10">
+                            <i data-lucide="shield-check" class="w-8 h-8 text-gold-400 mx-auto mb-3"></i>
+                            <div class="text-sm text-navy-200">稳健可靠</div>
+                        </div>
+                        <div class="text-center p-6 bg-navy-800/50 rounded-2xl border border-gold-400/10">
+                            <i data-lucide="globe" class="w-8 h-8 text-gold-400 mx-auto mb-3"></i>
+                            <div class="text-sm text-navy-200">全球视野</div>
+                        </div>
+                        <div class="text-center p-6 bg-navy-800/50 rounded-2xl border border-gold-400/10">
+                            <i data-lucide="heart-handshake" class="w-8 h-8 text-gold-400 mx-auto mb-3"></i>
+                            <div class="text-sm text-navy-200">用心服务</div>
+                        </div>
+                        <div class="text-center p-6 bg-navy-800/50 rounded-2xl border border-gold-400/10">
+                            <i data-lucide="lock" class="w-8 h-8 text-gold-400 mx-auto mb-3"></i>
+                            <div class="text-sm text-navy-200">隐私保密</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="relative py-24 lg:py-32 bg-gradient-to-b from-navy-900 to-navy-950">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <!-- Section header -->
+            <div class="text-center mb-20" data-aos="fade-up">
+                <div class="inline-flex items-center gap-3 mb-4">
+                    <div class="w-12 h-px bg-gold-400"></div>
+                    <span class="text-gold-400 text-sm tracking-[0.3em] uppercase">Services</span>
+                    <div class="w-12 h-px bg-gold-400"></div>
+                </div>
+                <h2 class="font-serif-cn text-4xl md:text-5xl lg:text-6xl font-bold">
+                    全方位 <span class="text-gold-400">财富管理服务</span>
+                </h2>
+                <p class="text-navy-200 mt-6 max-w-2xl mx-auto leading-relaxed">
+                    四大业务板块，覆盖个人与家族全生命周期的财富管理需求
+                </p>
+            </div>
+
+            <!-- Service cards -->
+            <div class="grid md:grid-cols-2 gap-6 lg:gap-8">
+                <!-- Service 1: Insurance -->
+                <div class="group relative" data-aos="fade-up" data-aos-delay="0">
+                    <div class="absolute inset-0 bg-gradient-to-br from-gold-400/0 to-gold-400/0 group-hover:from-gold-400/5 group-hover:to-gold-400/10 rounded-3xl transition-all duration-500"></div>
+                    <div class="relative p-8 lg:p-10 border border-gold-400/20 rounded-3xl hover:border-gold-400/60 transition-all duration-500 h-full">
+                        <div class="flex items-start justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center">
+                                <i data-lucide="shield-plus" class="w-7 h-7 text-navy-950"></i>
+                            </div>
+                            <span class="text-5xl font-serif-en font-bold text-gold-400/20 group-hover:text-gold-400/40 transition-colors">01</span>
+                        </div>
+                        <h3 class="font-serif-cn text-2xl font-bold text-white mb-3">保险咨询</h3>
+                        <p class="text-gold-400 text-sm tracking-wider mb-4 uppercase">Insurance Consulting</p>
+                        <ul class="space-y-3 text-navy-200">
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
+                                <span>分红重疾险规划</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
+                                <span>环球高端医疗保障</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
+                                <span>多元货币储蓄保险</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 2: Investment -->
+                <div class="group relative" data-aos="fade-up" data-aos-delay="100">
+                    <div class="absolute inset-0 bg-gradient-to-br from-gold-400/0 to-gold-400/0 group-hover:from-gold-400/5 group-hover:to-gold-400/10 rounded-3xl transition-all duration-500"></div>
+                    <div class="relative p-8 lg:p-10 border border-gold-400/20 rounded-3xl hover:border-gold-400/60 transition-all duration-500 h-full">
+                        <div class="flex items-start justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center">
+                                <i data-lucide="trending-up" class="w-7 h-7 text-navy-950"></i>
+                            </div>
+                            <span class="text-5xl font-serif-en font-bold text-gold-400/20 group-hover:text-gold-400/40 transition-colors">02</span>
+                        </div>
+                        <h3 class="font-serif-cn text-2xl font-bold text-white mb-3">投资理财管理</h3>
+                        <p class="text-gold-400 text-sm tracking-wider mb-4 uppercase">Investment Management</p>
+                        <ul class="space-y-3 text-navy-200">
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
+                                <span>保费融资方案</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
+                                <span>环球基金投资</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
+                                <span>信托传承规划</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
+                                <span>家族办公室服务</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 3: Financial Planning -->
+                <div class="group relative" data-aos="fade-up" data-aos-delay="200">
+                    <div class="absolute inset-0 bg-gradient-to-br from-gold-400/0 to-gold-400/0 group-hover:from-gold-400/5 group-hover:to-gold-400/10 rounded-3xl transition-all duration-500"></div>
+                    <div class="relative p-8 lg:p-10 border border-gold-400/20 rounded-3xl hover:border-gold-400/60 transition-all duration-500 h-full">
+                        <div class="flex items-start justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center">
+                                <i data-lucide="calculator" class="w-7 h-7 text-navy-950"></i>
+                            </div>
+                            <span class="text-5xl font-serif-en font-bold text-gold-400/20 group-hover:text-gold-400/40 transition-colors">03</span>
+                        </div>
+                        <h3 class="font-serif-cn text-2xl font-bold text-white mb-3">理财策划</h3>
+                        <p class="text-gold-400 text-sm tracking-wider mb-4 uppercase">Financial Planning</p>
+                        <ul class="space-y-3 text-navy-200">
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
+                                <span>美金储蓄计划</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
+                                <span>全球资产配置</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
+                                <span>子女教育基金</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
+                                <span>退休养老金规划</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 4: Other Services -->
+                <div class="group relative" data-aos="fade-up" data-aos-delay="300">
+                    <div class="absolute inset-0 bg-gradient-to-br from-gold-400/0 to-gold-400/0 group-hover:from-gold-400/5 group-hover:to-gold-400/10 rounded-3xl transition-all duration-500"></div>
+                    <div class="relative p-8 lg:p-10 border border-gold-400/20 rounded-3xl hover:border-gold-400/60 transition-all duration-500 h-full">
+                        <div class="flex items-start justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center">
+                                <i data-lucide="sparkles" class="w-7 h-7 text-navy-950"></i>
+                            </div>
+                            <span class="text-5xl font-serif-en font-bold text-gold-400/20 group-hover:text-gold-400/40 transition-colors">04</span>
+                        </div>
+                        <h3 class="font-serif-cn text-2xl font-bold text-white mb-3">其他业务</h3>
+                        <p class="text-gold-400 text-sm tracking-wider mb-4 uppercase">Other Services</p>
+                        <ul class="space-y-3 text-navy-200">
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
+                                <span>香港银行开户</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
+                                <span>高才/优才投资移民</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-gold-400 mt-0.5 flex-shrink-0"></i>
+                                <span>港加英美名校留学规划</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Disclaimer -->
+            <div class="mt-12 text-center text-xs text-navy-300 max-w-3xl mx-auto" data-aos="fade-up">
+                <p class="leading-relaxed">
+                    *以上服务根据客户需求及合规要求提供，具体方案以正式咨询沟通为准。投资有风险，理财需谨慎，过往业绩不代表未来表现。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Credentials Section -->
+    <section id="credentials" class="relative py-24 lg:py-32 bg-navy-900 overflow-hidden">
+        <div class="absolute inset-0 wave-pattern opacity-20"></div>
+
+        <div class="relative max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center mb-20" data-aos="fade-up">
+                <div class="inline-flex items-center gap-3 mb-4">
+                    <div class="w-12 h-px bg-gold-400"></div>
+                    <span class="text-gold-400 text-sm tracking-[0.3em] uppercase">Credentials</span>
+                    <div class="w-12 h-px bg-gold-400"></div>
+                </div>
+                <h2 class="font-serif-cn text-4xl md:text-5xl lg:text-6xl font-bold">
+                    专业 <span class="text-gold-400">资质背书</span>
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- MDRT Card -->
+                <div class="text-center p-10 bg-gradient-to-b from-navy-800 to-navy-900 border border-gold-400/30 rounded-3xl hover:scale-105 transition-transform duration-500" data-aos="zoom-in">
+                    <div class="w-32 h-32 mx-auto mb-6 rounded-full bg-gradient-to-br from-gold-400/20 to-gold-400/5 border-2 border-gold-400 flex items-center justify-center">
+                        <i data-lucide="award" class="w-16 h-16 text-gold-400"></i>
+                    </div>
+                    <h3 class="font-serif-en text-2xl font-bold text-gold-400 mb-2">MDRT</h3>
+                    <p class="font-serif-cn text-lg text-white mb-2">百万圆桌会员</p>
+                    <p class="text-sm text-navy-200 leading-relaxed">
+                        全球寿险行业最高荣誉之一<br>代表专业与诚信的卓越标准
+                    </p>
+                </div>
+
+                <!-- Education Card -->
+                <div class="text-center p-10 bg-gradient-to-b from-navy-800 to-navy-900 border border-gold-400/30 rounded-3xl hover:scale-105 transition-transform duration-500" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="w-32 h-32 mx-auto mb-6 rounded-full bg-gradient-to-br from-gold-400/20 to-gold-400/5 border-2 border-gold-400 flex items-center justify-center">
+                        <i data-lucide="graduation-cap" class="w-16 h-16 text-gold-400"></i>
+                    </div>
+                    <h3 class="font-serif-en text-2xl font-bold text-gold-400 mb-2">双硕士</h3>
+                    <p class="font-serif-cn text-lg text-white mb-2">跨国教育背景</p>
+                    <p class="text-sm text-navy-200 leading-relaxed">
+                        港浸大传媒硕士 +<br>费尔菲尔德商业分析硕士
+                    </p>
+                </div>
+
+                <!-- Experience Card -->
+                <div class="text-center p-10 bg-gradient-to-b from-navy-800 to-navy-900 border border-gold-400/30 rounded-3xl hover:scale-105 transition-transform duration-500" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="w-32 h-32 mx-auto mb-6 rounded-full bg-gradient-to-br from-gold-400/20 to-gold-400/5 border-2 border-gold-400 flex items-center justify-center">
+                        <i data-lucide="clock" class="w-16 h-16 text-gold-400"></i>
+                    </div>
+                    <h3 class="font-serif-en text-2xl font-bold text-gold-400 mb-2">10+</h3>
+                    <p class="font-serif-cn text-lg text-white mb-2">年行业深耕</p>
+                    <p class="text-sm text-navy-200 leading-relaxed">
+                        香港永居身份<br>深谙本地金融生态
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="relative py-24 lg:py-32 bg-gradient-to-b from-navy-950 to-navy-900">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <div class="inline-flex items-center gap-3 mb-4">
+                    <div class="w-12 h-px bg-gold-400"></div>
+                    <span class="text-gold-400 text-sm tracking-[0.3em] uppercase">Contact</span>
+                    <div class="w-12 h-px bg-gold-400"></div>
+                </div>
+                <h2 class="font-serif-cn text-4xl md:text-5xl lg:text-6xl font-bold">
+                    开启您的 <span class="text-gold-400">财富之旅</span>
+                </h2>
+                <p class="text-navy-200 mt-6 max-w-2xl mx-auto leading-relaxed">
+                    扫描二维码添加微信，或直接联系预约一对一专业咨询
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 max-w-5xl mx-auto">
+                <!-- WeChat QR -->
+                <div class="flex flex-col items-center" data-aos="fade-right">
+                    <div class="relative p-8 bg-white rounded-3xl shadow-2xl shadow-gold-400/20">
+                        <div class="absolute -top-3 -right-3 w-12 h-12 bg-gold-400 rounded-full flex items-center justify-center">
+                            <i data-lucide="message-circle" class="w-6 h-6 text-navy-950"></i>
+                        </div>
+                        <img src="assets/images/wechat-qr.jpg" alt="WeChat QR Code - 向曼鹂 Mandy" class="w-64 h-64 object-contain">
+                        <div class="mt-4 text-center">
+                            <div class="font-serif-cn text-navy-900 font-semibold">微信扫码咨询</div>
+                            <div class="text-sm text-navy-600 mt-1">Scan with WeChat</div>
+                        </div>
+                    </div>
+                    <p class="text-sm text-navy-200 mt-6 text-center max-w-xs">
+                        添加好友请备注 <span class="text-gold-400">"咨询"</span>，我将为您提供专业服务
+                    </p>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="space-y-6" data-aos="fade-left">
+                    <div class="p-6 bg-navy-800/50 border border-gold-400/20 rounded-2xl hover:border-gold-400/50 transition-all">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-gold-400/10 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="user" class="w-6 h-6 text-gold-400"></i>
+                            </div>
+                            <div>
+                                <div class="text-gold-400 text-xs tracking-wider mb-1 uppercase">WeChat ID</div>
+                                <div class="text-white font-medium">Mandy_Xiang</div>
+                                <div class="text-navy-200 text-sm mt-1">建议添加时备注"咨询"</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-6 bg-navy-800/50 border border-gold-400/20 rounded-2xl hover:border-gold-400/50 transition-all">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-gold-400/10 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="map-pin" class="w-6 h-6 text-gold-400"></i>
+                            </div>
+                            <div>
+                                <div class="text-gold-400 text-xs tracking-wider mb-1 uppercase">Service Area</div>
+                                <div class="text-white font-medium">Hong Kong · 中国香港</div>
+                                <div class="text-navy-200 text-sm mt-1">提供跨境全球资产配置服务</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-6 bg-navy-800/50 border border-gold-400/20 rounded-2xl hover:border-gold-400/50 transition-all">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-gold-400/10 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="clock" class="w-6 h-6 text-gold-400"></i>
+                            </div>
+                            <div>
+                                <div class="text-gold-400 text-xs tracking-wider mb-1 uppercase">Service Hours</div>
+                                <div class="text-white font-medium">周一至周六 9:00 - 21:00</div>
+                                <div class="text-navy-200 text-sm mt-1">Mon - Sat 9:00 AM - 9:00 PM</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-6 bg-gradient-to-r from-gold-400/10 to-gold-400/5 border border-gold-400/30 rounded-2xl">
+                        <div class="flex items-center gap-3 mb-3">
+                            <i data-lucide="gift" class="w-5 h-5 text-gold-400"></i>
+                            <span class="text-gold-400 font-semibold">首次咨询免费</span>
+                        </div>
+                        <p class="text-sm text-navy-200 leading-relaxed">
+                            首次咨询为您提供 30 分钟免费专业咨询服务，深入了解您的需求后制定专属财富管理方案。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy-950 border-t border-gold-400/20 py-12">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="grid md:grid-cols-3 gap-8 items-center">
+                <div>
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center font-serif-en font-bold text-navy-950">M</div>
+                        <div>
+                            <div class="font-serif-cn text-gold-400 text-lg font-semibold">向曼鹂 Mandy</div>
+                            <div class="text-[10px] tracking-[0.3em] text-navy-300 uppercase">Wealth Management</div>
+                        </div>
+                    </div>
+                    <p class="text-sm text-navy-300 leading-relaxed">
+                        专业的财富管理顾问，<br>为您的财富保驾护航。
+                    </p>
+                </div>
+
+                <div class="text-center">
+                    <div class="text-xs text-navy-300 tracking-wider uppercase mb-3">Quick Links</div>
+                    <div class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm">
+                        <a href="#about" class="text-navy-200 hover:text-gold-400 transition-colors">关于我</a>
+                        <a href="#services" class="text-navy-200 hover:text-gold-400 transition-colors">服务</a>
+                        <a href="#credentials" class="text-navy-200 hover:text-gold-400 transition-colors">资质</a>
+                        <a href="#contact" class="text-navy-200 hover:text-gold-400 transition-colors">联系</a>
+                    </div>
+                </div>
+
+                <div class="text-right">
+                    <div class="text-xs text-navy-300 tracking-wider uppercase mb-3">MDRT Member</div>
+                    <div class="inline-flex items-center gap-2 px-4 py-2 bg-gold-400/10 border border-gold-400/30 rounded-full">
+                        <i data-lucide="award" class="w-4 h-4 text-gold-400"></i>
+                        <span class="text-gold-400 text-sm font-semibold">Million Dollar Round Table</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gold-400/10 mt-8 pt-6 flex flex-col md:flex-row justify-between items-center gap-3 text-xs text-navy-300">
+                <div>© <span id="current-year">2026</span> 向曼鹂 Mandy. All rights reserved.</div>
+                <div>本网站内容仅供参考，不构成投资建议</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 w-12 h-12 bg-gold-400 hover:bg-gold-500 text-navy-950 rounded-full shadow-lg shadow-gold-400/30 flex items-center justify-center opacity-0 pointer-events-none transition-all z-50">
+        <i data-lucide="chevron-up" class="w-6 h-6"></i>
+    </button>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

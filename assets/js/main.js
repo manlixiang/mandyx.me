@@ -117,5 +117,55 @@ document.querySelectorAll('.group').forEach(card => {
     });
 });
 
+// ============= Scroll progress bar =============
+const progressBar = document.getElementById('scroll-progress');
+if (progressBar) {
+    window.addEventListener('scroll', () => {
+        const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+        const percent = scrollable > 0 ? (window.pageYOffset / scrollable) * 100 : 0;
+        progressBar.style.width = percent + '%';
+    });
+}
+
+// ============= Gallery lightbox =============
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightbox-img');
+const lightboxCaption = document.getElementById('lightbox-caption');
+const lightboxClose = document.getElementById('lightbox-close');
+
+function openLightbox(src, caption) {
+    if (!lightbox || !lightboxImg) return;
+    lightboxImg.src = src;
+    lightboxImg.alt = caption || '';
+    if (lightboxCaption) lightboxCaption.textContent = caption || '';
+    lightbox.classList.remove('hidden');
+    lightbox.classList.add('flex');
+    document.body.style.overflow = 'hidden';
+}
+
+function closeLightbox() {
+    if (!lightbox) return;
+    lightbox.classList.add('hidden');
+    lightbox.classList.remove('flex');
+    document.body.style.overflow = '';
+}
+
+document.querySelectorAll('.gallery-item').forEach(item => {
+    item.addEventListener('click', (e) => {
+        e.preventDefault();
+        openLightbox(item.dataset.gallery, item.dataset.caption);
+    });
+});
+
+if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+if (lightbox) {
+    lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) closeLightbox();
+    });
+}
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeLightbox();
+});
+
 console.log('%c✨ 向曼鹂 Mandy 个人品牌网站', 'color: #d4af37; font-size: 18px; font-weight: bold;');
-console.log('%cMDRT 百万圆桌会员 · 财富管理专家', 'color: #a8c0d8; font-size: 12px;');
+console.log('%cMDRT 百万圆桌会员 · 财富管理专家 · ITF 业余网球教练 · 6 场马拉松完赛 · 二级攀岩运动员 · 尼泊尔 ABC · 澳美工作与旅居', 'color: #a8c0d8; font-size: 12px;');
