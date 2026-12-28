@@ -63,8 +63,11 @@ mandyx/
         ├── marathon-cert-2024.jpg # 2024 渣打香港半马成绩证明
         ├── marathon-cert-2025.jpg # 2025 渣打香港半马成绩证明
         ├── streetathon-cert-2024.jpg # 2024 嘉里香港街马半马成绩证明
-        ├── marathon-heart.jpg        # 渣打中国香港马拉松官方赛道照（比心）
-        ├── marathon-wave.jpg         # 渣打中国香港马拉松官方赛道照（挥手）
+        ├── marathon-heart.jpg        # 赛场上的照片（比心，本人实拍）
+        ├── marathon-wave.jpg         # 赛场上的照片（挥手，本人实拍）
+        ├── marathon-medal-2016.jpg   # 2016 深圳国际马拉松完赛奖牌（赛事官方奖牌图）
+        ├── marathon-medal-2026.jpg   # 2026 阳江海陵岛马拉松完赛奖牌背面（赛事官方奖牌图）
+        ├── marathon-medal-2026-front.jpg # 2026 阳江海陵岛马拉松完赛奖牌正面（赛事官方奖牌图）
         ├── streetathon-medal-2024.jpg # 2024 嘉里香港街马半马完赛奖牌
         ├── marathon-medal-2019.jpg # 2019 渣打香港马拉松完赛奖牌
         ├── marathon-dawn.jpg     # 长跑主题氛围配图
