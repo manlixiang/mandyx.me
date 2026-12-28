@@ -49,7 +49,10 @@ mandyx/
         ├── portrait.jpg          # 专业形象照
         ├── wechat-qr.jpg         # 微信二维码
         ├── business-card.jpg     # 原始名片图片
-        ├── tennis-hero.jpg       # 球场写真（首屏/主图）
+        ├── aia-honour.jpg        # AIA 荣誉时刻 · 手捧鲜花（专业资质区）
+        ├── tennis-trophy.jpg     # 网球冠军奖杯照（「守住节奏，也守住热爱」主图）
+        ├── tennis-evening.jpg    # 暮色球场挥拍（四宫格第一张）
+        ├── tennis-hero.jpg       # 球场写真（备用）
         ├── tennis-forehand.jpg   # 正手击球
         ├── tennis-lunge.jpg      # 底线移动
         ├── tennis-clay.jpg       # 红土球场
